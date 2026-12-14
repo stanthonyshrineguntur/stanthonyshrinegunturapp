@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Expo / React Native
+node_modules/
+mobile/node_modules/
+.expo/
+mobile/.expo/
+dist/
+mobile/dist/
+web-build/
+mobile/web-build/
+.metro-health-check*
+*.tsbuildinfo
+
+# Native build outputs
+mobile/android/
+mobile/ios/
+*.apk
+*.aab
+*.ipa
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Packaging & local OS files
+*.zip
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local

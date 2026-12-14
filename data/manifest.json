@@ -1,0 +1,1225 @@
+{
+  "site_url": "https://www.stanthonyshrineguntur.com",
+  "app_name": "St. Anthony Shrine, Guntur",
+  "bundle_id": "com.stanthonyshrine.guntur",
+  "content_hash": "d4aff230ae490eee",
+  "last_sync_at": "2026-12-14T07:49:05.134534+00:00",
+  "logo_path": "data/assets/shrine-logo.png",
+  "logo": {
+    "filename": "shrine-logo.png",
+    "width": 500,
+    "height": 500,
+    "sha256": "26d971849a82ecb3"
+  },
+  "page_counts": {
+    "te": 16,
+    "en": 16
+  },
+  "asset_count": 92,
+  "assets": [
+    {
+      "filename": "img_03526601c7f26e2b.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 144268,
+      "sha256": "03526601c7f26e2b",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_04e11990d056d78a.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 72992,
+      "sha256": "04e11990d056d78a",
+      "source_pages": [
+        "/మతరణల-సదశ",
+        "/home/most-rev-bishops-message"
+      ]
+    },
+    {
+      "filename": "img_0651b93bad53a1ed.png",
+      "width": 88,
+      "height": 88,
+      "bytes": 660,
+      "sha256": "0651b93bad53a1ed",
+      "source_pages": [
+        "/సవగత",
+        "/home",
+        "/సపరదచడ",
+        "/home/contact-us"
+      ]
+    },
+    {
+      "filename": "img_079691492d92e265.jpg",
+      "width": 562,
+      "height": 1000,
+      "bytes": 82296,
+      "sha256": "079691492d92e265",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_0ef888fa305f4050.jpg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 83296,
+      "sha256": "0ef888fa305f4050",
+      "source_pages": [
+        "/సవగత",
+        "/home",
+        "/అదభతల-miracles"
+      ]
+    },
+    {
+      "filename": "img_0fb87a2061abe752.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 42825,
+      "sha256": "0fb87a2061abe752",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_105130ee9a217c4d.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 149360,
+      "sha256": "105130ee9a217c4d",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_10af44ec9d223b84.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 70317,
+      "sha256": "10af44ec9d223b84",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_12c72733941e42a5.jpg",
+      "width": 1000,
+      "height": 450,
+      "bytes": 123521,
+      "sha256": "12c72733941e42a5",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_1699a4d36ee325c6.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 73220,
+      "sha256": "1699a4d36ee325c6",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_20a124c14114e302.jpg",
+      "width": 1000,
+      "height": 450,
+      "bytes": 124947,
+      "sha256": "20a124c14114e302",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_25816663b6e182e0.jpg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 110929,
+      "sha256": "25816663b6e182e0",
+      "source_pages": [
+        "/సతయపదశ-సకషపమ",
+        "/home/catechism-of-the-catholic-church"
+      ]
+    },
+    {
+      "filename": "img_2c310d6e95090496.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 86197,
+      "sha256": "2c310d6e95090496",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_2ca8b6a49e71ff6d.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 126611,
+      "sha256": "2ca8b6a49e71ff6d",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_2e579f2a769c1059.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 143638,
+      "sha256": "2e579f2a769c1059",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_3168cd8f9ae2481d.jpg",
+      "width": 1000,
+      "height": 504,
+      "bytes": 115373,
+      "sha256": "3168cd8f9ae2481d",
+      "source_pages": [
+        "/home/shrine-timings"
+      ]
+    },
+    {
+      "filename": "img_34cf263456bb2b6a.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 149245,
+      "sha256": "34cf263456bb2b6a",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_35b83f19ae439673.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 76611,
+      "sha256": "35b83f19ae439673",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_370eae157ea30c37.jpg",
+      "width": 1000,
+      "height": 394,
+      "bytes": 23707,
+      "sha256": "370eae157ea30c37",
+      "source_pages": [
+        "/పజ-కరయకరమమల"
+      ]
+    },
+    {
+      "filename": "img_379dcb1d65048ce1.jpg",
+      "width": 1000,
+      "height": 504,
+      "bytes": 123371,
+      "sha256": "379dcb1d65048ce1",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_39be20031b083f62.jpg",
+      "width": 1000,
+      "height": 887,
+      "bytes": 105018,
+      "sha256": "39be20031b083f62",
+      "source_pages": [
+        "/home"
+      ]
+    },
+    {
+      "filename": "img_3aa61168354392ad.jpg",
+      "width": 367,
+      "height": 650,
+      "bytes": 33875,
+      "sha256": "3aa61168354392ad",
+      "source_pages": [
+        "/వచరణ-గరవల-సదశ",
+        "/home/shrine-rectors-message"
+      ]
+    },
+    {
+      "filename": "img_493adadd076544df.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 95245,
+      "sha256": "493adadd076544df",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_49bce6f6148bb586.jpg",
+      "width": 1000,
+      "height": 636,
+      "bytes": 52270,
+      "sha256": "49bce6f6148bb586",
+      "source_pages": [
+        "/మమ",
+        "/home/about-us"
+      ]
+    },
+    {
+      "filename": "img_4dcc469f42e7ab19.jpg",
+      "width": 910,
+      "height": 605,
+      "bytes": 56965,
+      "sha256": "4dcc469f42e7ab19",
+      "source_pages": [
+        "/అనదన-పరరథనల",
+        "/home/prayers"
+      ]
+    },
+    {
+      "filename": "img_5257742a1a24ab8f.jpg",
+      "width": 1000,
+      "height": 887,
+      "bytes": 103488,
+      "sha256": "5257742a1a24ab8f",
+      "source_pages": [
+        "/సవగత"
+      ]
+    },
+    {
+      "filename": "img_563c1a6b5a3e8f88.jpg",
+      "width": 674,
+      "height": 1000,
+      "bytes": 189275,
+      "sha256": "563c1a6b5a3e8f88",
+      "source_pages": [
+        "/పజ-కరయకరమమల"
+      ]
+    },
+    {
+      "filename": "img_58a34aeaf7dc7cbd.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 99509,
+      "sha256": "58a34aeaf7dc7cbd",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_61df5e5ed76a6252.jpg",
+      "width": 1000,
+      "height": 504,
+      "bytes": 122801,
+      "sha256": "61df5e5ed76a6252",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_627c91aafa5422a4.jpg",
+      "width": 1000,
+      "height": 636,
+      "bytes": 80693,
+      "sha256": "627c91aafa5422a4",
+      "source_pages": [
+        "/మమ",
+        "/home/about-us"
+      ]
+    },
+    {
+      "filename": "img_637cdafff9f5b490.jpg",
+      "width": 904,
+      "height": 804,
+      "bytes": 178594,
+      "sha256": "637cdafff9f5b490",
+      "source_pages": [
+        "/సవగత",
+        "/home"
+      ]
+    },
+    {
+      "filename": "img_63c5099d45d1f5fb.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 118669,
+      "sha256": "63c5099d45d1f5fb",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_673ddd67c74452bd.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 86507,
+      "sha256": "673ddd67c74452bd",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_6bf669236b6f092b.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 75723,
+      "sha256": "6bf669236b6f092b",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_6e0c46ddebf54f42.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 132768,
+      "sha256": "6e0c46ddebf54f42",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_6fd25e0bc262313e.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 96481,
+      "sha256": "6fd25e0bc262313e",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_720c43ac847a96a1.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 96246,
+      "sha256": "720c43ac847a96a1",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_72498179da3e89de.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 89071,
+      "sha256": "72498179da3e89de",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_732c29f8b4c2b032.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 94789,
+      "sha256": "732c29f8b4c2b032",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_73b54a6589273f09.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 102460,
+      "sha256": "73b54a6589273f09",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_77a34c4c252c0831.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 86210,
+      "sha256": "77a34c4c252c0831",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_7c0819dff78cda97.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 147227,
+      "sha256": "7c0819dff78cda97",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_7c1bcf96986b3521.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 92377,
+      "sha256": "7c1bcf96986b3521",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_7ef35eb8efab318e.jpg",
+      "width": 654,
+      "height": 380,
+      "bytes": 23160,
+      "sha256": "7ef35eb8efab318e",
+      "source_pages": [
+        "/మమ",
+        "/home/about-us"
+      ]
+    },
+    {
+      "filename": "img_85afd797d36986b6.jpg",
+      "width": 1000,
+      "height": 636,
+      "bytes": 57767,
+      "sha256": "85afd797d36986b6",
+      "source_pages": [
+        "/మమ",
+        "/home/about-us"
+      ]
+    },
+    {
+      "filename": "img_87bf3e753e2f21b4.jpg",
+      "width": 1000,
+      "height": 852,
+      "bytes": 102733,
+      "sha256": "87bf3e753e2f21b4",
+      "source_pages": [
+        "/సపరదచడ",
+        "/home/contact-us"
+      ]
+    },
+    {
+      "filename": "img_87f8cdea1a6c3934.jpg",
+      "width": 1000,
+      "height": 394,
+      "bytes": 23813,
+      "sha256": "87f8cdea1a6c3934",
+      "source_pages": [
+        "/home/shrine-timings"
+      ]
+    },
+    {
+      "filename": "img_8b3cc14192a23819.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 126649,
+      "sha256": "8b3cc14192a23819",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_8ca3f24aadea3e15.jpg",
+      "width": 562,
+      "height": 1000,
+      "bytes": 78877,
+      "sha256": "8ca3f24aadea3e15",
+      "source_pages": [
+        "/మతరణల-సదశ",
+        "/home/most-rev-bishops-message"
+      ]
+    },
+    {
+      "filename": "img_949c2c74bb2fff59.jpg",
+      "width": 1000,
+      "height": 497,
+      "bytes": 34422,
+      "sha256": "949c2c74bb2fff59",
+      "source_pages": [
+        "/సపరదచడ",
+        "/home/contact-us"
+      ]
+    },
+    {
+      "filename": "img_95fd64af2cb06820.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 67611,
+      "sha256": "95fd64af2cb06820",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_978a42eaff0dc34c.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 111166,
+      "sha256": "978a42eaff0dc34c",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_99ba7cd7a059f65e.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 110793,
+      "sha256": "99ba7cd7a059f65e",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_99e55cb82c7486ce.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 103303,
+      "sha256": "99e55cb82c7486ce",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_9fc45a9676d0db8c.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 158289,
+      "sha256": "9fc45a9676d0db8c",
+      "source_pages": [
+        "/పనత-అతనవర-ఆతమగత",
+        "/home/punitha-anthony-vaari-aathmageetham"
+      ]
+    },
+    {
+      "filename": "img_a1c38b6982b1c1b8.jpg",
+      "width": 674,
+      "height": 1000,
+      "bytes": 179801,
+      "sha256": "a1c38b6982b1c1b8",
+      "source_pages": [
+        "/పజ-కరయకరమమల"
+      ]
+    },
+    {
+      "filename": "img_a310a3b3538f381d.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 94953,
+      "sha256": "a310a3b3538f381d",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_a34bcb1087c6db0e.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 118062,
+      "sha256": "a34bcb1087c6db0e",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_a8fcf72680f85c9c.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 82613,
+      "sha256": "a8fcf72680f85c9c",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_ac20d7d326459bfd.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 111833,
+      "sha256": "ac20d7d326459bfd",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_ac8615fe1c49d492.png",
+      "width": 500,
+      "height": 500,
+      "bytes": 253156,
+      "sha256": "ac8615fe1c49d492",
+      "source_pages": [
+        "/సవగత",
+        "/home",
+        "/సపరదచడ",
+        "/మతరణల-సదశ",
+        "/వచరణ-గరవల-సదశ",
+        "/అనదన-పరరథనల",
+        "/దవయబలపజ",
+        "/జపమల",
+        "/పరశదధ-సలవ-మరగమ",
+        "/సతయపదశ-సకషపమ",
+        "/పజ-కరయకరమమల",
+        "/మమ",
+        "/పనత-అతనవర-ఆతమగత",
+        "/అదభతల-miracles",
+        "/vatican-news",
+        "/gallery",
+        "/feedback",
+        "/home/shrine-rectors-message",
+        "/home/most-rev-bishops-message",
+        "/home/prayers",
+        "/home/the-order-of-mass",
+        "/home/holy-rosary",
+        "/home/stations-of-the-cross",
+        "/home/catechism-of-the-catholic-church",
+        "/home/shrine-timings",
+        "/home/about-us",
+        "/home/punitha-anthony-vaari-aathmageetham",
+        "/home/contact-us"
+      ]
+    },
+    {
+      "filename": "img_add6bcd19982ed18.jpg",
+      "width": 1000,
+      "height": 504,
+      "bytes": 113813,
+      "sha256": "add6bcd19982ed18",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_b80817bced342d74.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 116999,
+      "sha256": "b80817bced342d74",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_bc1b3a3af45fff02.jpg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 60381,
+      "sha256": "bc1b3a3af45fff02",
+      "source_pages": [
+        "/వచరణ-గరవల-సదశ",
+        "/home/shrine-rectors-message"
+      ]
+    },
+    {
+      "filename": "img_bc4b3ef8919107e5.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 122973,
+      "sha256": "bc4b3ef8919107e5",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_bfe225100d3bc9a8.jpg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 66111,
+      "sha256": "bfe225100d3bc9a8",
+      "source_pages": [
+        "/దవయబలపజ",
+        "/home/the-order-of-mass"
+      ]
+    },
+    {
+      "filename": "img_c500ad445b14ade0.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 91897,
+      "sha256": "c500ad445b14ade0",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_c69761fcff33626c.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 95253,
+      "sha256": "c69761fcff33626c",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_c8788f750991ab2f.jpg",
+      "width": 450,
+      "height": 1000,
+      "bytes": 87608,
+      "sha256": "c8788f750991ab2f",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_cb419510334dd9e5.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 100604,
+      "sha256": "cb419510334dd9e5",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_cbd4d93d0442e1fb.jpg",
+      "width": 1000,
+      "height": 450,
+      "bytes": 98051,
+      "sha256": "cbd4d93d0442e1fb",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_cfe55e19f7bc2ca3.png",
+      "width": 96,
+      "height": 96,
+      "bytes": 2947,
+      "sha256": "cfe55e19f7bc2ca3",
+      "source_pages": [
+        "/సవగత",
+        "/home",
+        "/సపరదచడ",
+        "/home/contact-us"
+      ]
+    },
+    {
+      "filename": "img_d01164c02274a3c5.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 126515,
+      "sha256": "d01164c02274a3c5",
+      "source_pages": [
+        "/పరశదధ-సలవ-మరగమ",
+        "/gallery",
+        "/home/stations-of-the-cross"
+      ]
+    },
+    {
+      "filename": "img_d1fefebcb3c61714.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 119074,
+      "sha256": "d1fefebcb3c61714",
+      "source_pages": [
+        "/మమ",
+        "/home/about-us"
+      ]
+    },
+    {
+      "filename": "img_dc731c52e3101e36.jpg",
+      "width": 780,
+      "height": 1000,
+      "bytes": 134456,
+      "sha256": "dc731c52e3101e36",
+      "source_pages": [
+        "/పనత-అతనవర-ఆతమగత",
+        "/home/punitha-anthony-vaari-aathmageetham"
+      ]
+    },
+    {
+      "filename": "img_de9accb6ea4b5241.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 96175,
+      "sha256": "de9accb6ea4b5241",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_eab9ae516287f803.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 85524,
+      "sha256": "eab9ae516287f803",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_ec6a90a41bac7d74.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 133358,
+      "sha256": "ec6a90a41bac7d74",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_edd1706a2a5ca76d.jpg",
+      "width": 1000,
+      "height": 450,
+      "bytes": 102566,
+      "sha256": "edd1706a2a5ca76d",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_f1af803b99e763a9.png",
+      "width": 500,
+      "height": 500,
+      "bytes": 253126,
+      "sha256": "f1af803b99e763a9",
+      "source_pages": [
+        "/feedback"
+      ]
+    },
+    {
+      "filename": "img_f41a717d10f16106.jpg",
+      "width": 1000,
+      "height": 504,
+      "bytes": 130405,
+      "sha256": "f41a717d10f16106",
+      "source_pages": [
+        "/పజ-కరయకరమమల"
+      ]
+    },
+    {
+      "filename": "img_f88ec3108003773e.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 144796,
+      "sha256": "f88ec3108003773e",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_fa28bb71b1d94e7b.jpg",
+      "width": 997,
+      "height": 884,
+      "bytes": 157342,
+      "sha256": "fa28bb71b1d94e7b",
+      "source_pages": [
+        "/సవగత"
+      ]
+    },
+    {
+      "filename": "img_fa2befdee76c9d96.jpg",
+      "width": 1000,
+      "height": 450,
+      "bytes": 117441,
+      "sha256": "fa2befdee76c9d96",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_fa77e222e0dc5140.png",
+      "width": 88,
+      "height": 88,
+      "bytes": 1524,
+      "sha256": "fa77e222e0dc5140",
+      "source_pages": [
+        "/సవగత",
+        "/home",
+        "/సపరదచడ",
+        "/home/contact-us"
+      ]
+    },
+    {
+      "filename": "img_faa5e8d32bc4386a.jpg",
+      "width": 1000,
+      "height": 504,
+      "bytes": 98687,
+      "sha256": "faa5e8d32bc4386a",
+      "source_pages": [
+        "/జపమల",
+        "/home/holy-rosary"
+      ]
+    },
+    {
+      "filename": "img_fce36cb22a34259c.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 99889,
+      "sha256": "fce36cb22a34259c",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_fe351145c97a85a2.jpg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 123768,
+      "sha256": "fe351145c97a85a2",
+      "source_pages": [
+        "/vatican-news"
+      ]
+    },
+    {
+      "filename": "img_fe35a01828d07291.jpg",
+      "width": 954,
+      "height": 846,
+      "bytes": 148080,
+      "sha256": "fe35a01828d07291",
+      "source_pages": [
+        "/home"
+      ]
+    },
+    {
+      "filename": "img_ff26da154cbfc1d0.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 110552,
+      "sha256": "ff26da154cbfc1d0",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_fff2f13772594e03.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 146773,
+      "sha256": "fff2f13772594e03",
+      "source_pages": [
+        "/gallery"
+      ]
+    }
+  ],
+  "nav_te": [
+    {
+      "id": "te-home",
+      "slug": "/సవగత",
+      "label": "St. Anthony Shrine, Guntur"
+    },
+    {
+      "id": "te-bishops-message",
+      "slug": "/మతరణల-సదశ",
+      "label": "మేత్రాణుల సందేశం"
+    },
+    {
+      "id": "te-rectors-message",
+      "slug": "/వచరణ-గరవల-సదశ",
+      "label": "విచారణ గురువుల సందేశం"
+    },
+    {
+      "id": "te-prayers",
+      "slug": "/అనదన-పరరథనల",
+      "label": "అనుదిన ప్రార్థనలు"
+    },
+    {
+      "id": "te-order-of-mass",
+      "slug": "/దవయబలపజ",
+      "label": "దివ్యబలిపూజ"
+    },
+    {
+      "id": "te-holy-rosary",
+      "slug": "/జపమల",
+      "label": "జపమాల"
+    },
+    {
+      "id": "te-stations-of-cross",
+      "slug": "/పరశదధ-సలవ-మరగమ",
+      "label": "పరిశుద్ధ సిలువ మార్గము"
+    },
+    {
+      "id": "te-catechism",
+      "slug": "/సతయపదశ-సకషపమ",
+      "label": "సత్యోపదేశ సంక్షేపము"
+    },
+    {
+      "id": "te-shrine-timings",
+      "slug": "/పజ-కరయకరమమల",
+      "label": "పూజా కార్యక్రమములు"
+    },
+    {
+      "id": "te-about-us",
+      "slug": "/మమ",
+      "label": "మేము"
+    },
+    {
+      "id": "te-aathmageetham",
+      "slug": "/పనత-అతనవర-ఆతమగత",
+      "label": "పునీత అంతోనివారి ఆత్మగీతం"
+    },
+    {
+      "id": "te-miracles",
+      "slug": "/అదభతల-miracles",
+      "label": "అద్భుతాలు - Miracles"
+    },
+    {
+      "id": "te-vatican-news",
+      "slug": "/vatican-news",
+      "label": "Vatican News"
+    },
+    {
+      "id": "te-gallery",
+      "slug": "/gallery",
+      "label": "Gallery"
+    },
+    {
+      "id": "te-feedback",
+      "slug": "/feedback",
+      "label": "Feedback"
+    },
+    {
+      "id": "te-contact-us",
+      "slug": "/సపరదచడ",
+      "label": "సంప్రదించండి"
+    }
+  ],
+  "nav_en": [
+    {
+      "id": "en-home",
+      "slug": "/home",
+      "label": "Home"
+    },
+    {
+      "id": "en-rectors-message",
+      "slug": "/home/shrine-rectors-message",
+      "label": "Shrine Rector's Message"
+    },
+    {
+      "id": "en-bishops-message",
+      "slug": "/home/most-rev-bishops-message",
+      "label": "Most Rev. Bishop's Message"
+    },
+    {
+      "id": "en-prayers",
+      "slug": "/home/prayers",
+      "label": "Prayers"
+    },
+    {
+      "id": "en-order-of-mass",
+      "slug": "/home/the-order-of-mass",
+      "label": "The Order of Mass"
+    },
+    {
+      "id": "en-holy-rosary",
+      "slug": "/home/holy-rosary",
+      "label": "Holy Rosary"
+    },
+    {
+      "id": "en-stations-of-cross",
+      "slug": "/home/stations-of-the-cross",
+      "label": "Stations of the Cross"
+    },
+    {
+      "id": "en-catechism",
+      "slug": "/home/catechism-of-the-catholic-church",
+      "label": "Catechism of the Catholic Church"
+    },
+    {
+      "id": "en-shrine-timings",
+      "slug": "/home/shrine-timings",
+      "label": "Shrine Timings"
+    },
+    {
+      "id": "en-about-us",
+      "slug": "/home/about-us",
+      "label": "About Us"
+    },
+    {
+      "id": "en-aathmageetham",
+      "slug": "/home/punitha-anthony-vaari-aathmageetham",
+      "label": "Punitha Anthony Vaari Aathmageetham"
+    },
+    {
+      "id": "en-miracles",
+      "slug": "/అదభతల-miracles",
+      "label": "Miracles"
+    },
+    {
+      "id": "en-vatican-news",
+      "slug": "/vatican-news",
+      "label": "Vatican News"
+    },
+    {
+      "id": "en-gallery",
+      "slug": "/gallery",
+      "label": "Gallery"
+    },
+    {
+      "id": "en-feedback",
+      "slug": "/feedback",
+      "label": "Feedback"
+    },
+    {
+      "id": "en-contact-us",
+      "slug": "/home/contact-us",
+      "label": "Contact Us"
+    }
+  ],
+  "paired_slugs": {
+    "te-home": "en-home",
+    "en-home": "te-home",
+    "te-bishops-message": "en-bishops-message",
+    "en-bishops-message": "te-bishops-message",
+    "te-rectors-message": "en-rectors-message",
+    "en-rectors-message": "te-rectors-message",
+    "te-prayers": "en-prayers",
+    "en-prayers": "te-prayers",
+    "te-order-of-mass": "en-order-of-mass",
+    "en-order-of-mass": "te-order-of-mass",
+    "te-holy-rosary": "en-holy-rosary",
+    "en-holy-rosary": "te-holy-rosary",
+    "te-stations-of-cross": "en-stations-of-cross",
+    "en-stations-of-cross": "te-stations-of-cross",
+    "te-catechism": "en-catechism",
+    "en-catechism": "te-catechism",
+    "te-shrine-timings": "en-shrine-timings",
+    "en-shrine-timings": "te-shrine-timings",
+    "te-about-us": "en-about-us",
+    "en-about-us": "te-about-us",
+    "te-aathmageetham": "en-aathmageetham",
+    "en-aathmageetham": "te-aathmageetham",
+    "te-miracles": "en-miracles",
+    "en-miracles": "te-miracles",
+    "te-vatican-news": "en-vatican-news",
+    "en-vatican-news": "te-vatican-news",
+    "te-gallery": "en-gallery",
+    "en-gallery": "te-gallery",
+    "te-feedback": "en-feedback",
+    "en-feedback": "te-feedback",
+    "te-contact-us": "en-contact-us",
+    "en-contact-us": "te-contact-us"
+  },
+  "annadanam": {
+    "te": "ప్రతి మంగళవారము నిద్రచేయనున్న భక్తులకు అన్నదానము నిమిత్తము దాతలుగా ఉండదలచినచో విచారణ గురువులను (7075047884) సంప్రదించవలసినదిగా మనవి. Contact Us",
+    "en": "For donating to the good cause of offering food for the devotees who wish to sleep at the shrine every Tuesday, kindly contact our Shrine Rector (7075047884).",
+    "phone": "+91 7075047884"
+  },
+  "contact_info": {
+    "name_en": "St. Anthony Shrine, Guntur",
+    "name_te": "పునీత అంతోనివారి పుణ్యక్షేత్రం, గుంటూరు",
+    "address": "St. Anthony Shrine, Nagarjuna Sagar Road, Nagarampalem, Guntur, Andhra Pradesh 522004",
+    "phone": "+91 7075047884",
+    "emails": [
+      "support@stanthonyshrineguntur.com",
+      "stantonyshrine6@gmail.com"
+    ],
+    "coordinates": {
+      "lat": 16.29195,
+      "lng": 80.439725
+    },
+    "youtube": "https://www.youtube.com/@StAnthonyShrineGuntur"
+  },
+  "timings_highlights": [
+    {
+      "title_te": "మంగళవారము ప్రత్యేక ప్రార్థనలు",
+      "title_en": "Tuesday Special Devotions",
+      "detail_te": "ప్రతి మంగళవారము ఉదయం & సాయంత్రం ప్రత్యేక దివ్యబలిపూజ మరియు నవదిన ప్రార్థనలు",
+      "detail_en": "Special Holy Mass, Novena Prayers & Annadanam every Tuesday",
+      "page_id_te": "te-shrine-timings",
+      "page_id_en": "en-shrine-timings"
+    },
+    {
+      "title_te": "ప్రత్యక్ష ప్రసారము",
+      "title_en": "Live Holy Mass Stream",
+      "detail_te": "పుణ్యక్షేత్రం నుండి ప్రతిరోజూ యూట్యూబ్ ప్రత్యక్ష ప్రసారం",
+      "detail_en": "Watch daily shrine liturgies on YouTube Live",
+      "page_id_te": "te-home",
+      "page_id_en": "en-home"
+    }
+  ]
+}
