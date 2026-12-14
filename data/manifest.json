@@ -2,21 +2,31 @@
   "site_url": "https://www.stanthonyshrineguntur.com",
   "app_name": "St. Anthony Shrine, Guntur",
   "bundle_id": "com.stanthonyshrine.guntur",
-  "content_hash": "d4aff230ae490eee",
-  "last_sync_at": "2026-12-14T07:49:05.134534+00:00",
+  "content_hash": "20f3bebb79f49f33",
+  "last_sync_at": "2026-12-14T10:09:23.561197+00:00",
   "logo_path": "data/assets/shrine-logo.png",
   "logo": {
     "filename": "shrine-logo.png",
     "width": 500,
     "height": 500,
-    "sha256": "26d971849a82ecb3"
+    "sha256": "4e4b22e3bd0fc30c"
   },
   "page_counts": {
     "te": 16,
     "en": 16
   },
-  "asset_count": 92,
+  "asset_count": 108,
   "assets": [
+    {
+      "filename": "img_034f73e18210db51.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 142198,
+      "sha256": "034f73e18210db51",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
     {
       "filename": "img_03526601c7f26e2b.jpg",
       "width": 1000,
@@ -35,6 +45,7 @@
       "sha256": "04e11990d056d78a",
       "source_pages": [
         "/మతరణల-సదశ",
+        "/gallery",
         "/home/most-rev-bishops-message"
       ]
     },
@@ -42,7 +53,7 @@
       "filename": "img_0651b93bad53a1ed.png",
       "width": 88,
       "height": 88,
-      "bytes": 660,
+      "bytes": 683,
       "sha256": "0651b93bad53a1ed",
       "source_pages": [
         "/సవగత",
@@ -99,6 +110,16 @@
       "height": 563,
       "bytes": 70317,
       "sha256": "10af44ec9d223b84",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_11431970838a47d7.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 102663,
+      "sha256": "11431970838a47d7",
       "source_pages": [
         "/gallery"
       ]
@@ -175,6 +196,16 @@
       ]
     },
     {
+      "filename": "img_2f54f93931adf354.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 80475,
+      "sha256": "2f54f93931adf354",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_3168cd8f9ae2481d.jpg",
       "width": 1000,
       "height": 504,
@@ -225,6 +256,16 @@
       ]
     },
     {
+      "filename": "img_383d961655a0845d.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 105364,
+      "sha256": "383d961655a0845d",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_39be20031b083f62.jpg",
       "width": 1000,
       "height": 887,
@@ -243,6 +284,26 @@
       "source_pages": [
         "/వచరణ-గరవల-సదశ",
         "/home/shrine-rectors-message"
+      ]
+    },
+    {
+      "filename": "img_3c68ded97cddda87.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 89612,
+      "sha256": "3c68ded97cddda87",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_3c837f630d94349d.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 119525,
+      "sha256": "3c837f630d94349d",
+      "source_pages": [
+        "/gallery"
       ]
     },
     {
@@ -308,6 +369,16 @@
       ]
     },
     {
+      "filename": "img_5a44db20104dc6eb.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 103124,
+      "sha256": "5a44db20104dc6eb",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_61df5e5ed76a6252.jpg",
       "width": 1000,
       "height": 504,
@@ -355,6 +426,16 @@
       "height": 563,
       "bytes": 86507,
       "sha256": "673ddd67c74452bd",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_6853c47fb46121d9.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 107739,
+      "sha256": "6853c47fb46121d9",
       "source_pages": [
         "/gallery"
       ]
@@ -430,11 +511,31 @@
       ]
     },
     {
+      "filename": "img_7665d3d1aa14c44f.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 101997,
+      "sha256": "7665d3d1aa14c44f",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_77a34c4c252c0831.jpg",
       "width": 1000,
       "height": 563,
       "bytes": 86210,
       "sha256": "77a34c4c252c0831",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_7b3dd1b5bff73be3.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 138530,
+      "sha256": "7b3dd1b5bff73be3",
       "source_pages": [
         "/gallery"
       ]
@@ -468,6 +569,16 @@
       "source_pages": [
         "/మమ",
         "/home/about-us"
+      ]
+    },
+    {
+      "filename": "img_81f70c48d2d41af2.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 88031,
+      "sha256": "81f70c48d2d41af2",
+      "source_pages": [
+        "/gallery"
       ]
     },
     {
@@ -521,6 +632,16 @@
       "source_pages": [
         "/మతరణల-సదశ",
         "/home/most-rev-bishops-message"
+      ]
+    },
+    {
+      "filename": "img_8fab2ce6160ff043.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 77497,
+      "sha256": "8fab2ce6160ff043",
+      "source_pages": [
+        "/gallery"
       ]
     },
     {
@@ -639,7 +760,7 @@
       "filename": "img_ac8615fe1c49d492.png",
       "width": 500,
       "height": 500,
-      "bytes": 253156,
+      "bytes": 253763,
       "sha256": "ac8615fe1c49d492",
       "source_pages": [
         "/సవగత",
@@ -778,7 +899,7 @@
       "filename": "img_cfe55e19f7bc2ca3.png",
       "width": 96,
       "height": 96,
-      "bytes": 2947,
+      "bytes": 2978,
       "sha256": "cfe55e19f7bc2ca3",
       "source_pages": [
         "/సవగత",
@@ -807,7 +928,28 @@
       "sha256": "d1fefebcb3c61714",
       "source_pages": [
         "/మమ",
+        "/gallery",
         "/home/about-us"
+      ]
+    },
+    {
+      "filename": "img_d2b670c0f884ee70.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 94114,
+      "sha256": "d2b670c0f884ee70",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_d431624a12c9d14c.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 94297,
+      "sha256": "d431624a12c9d14c",
+      "source_pages": [
+        "/gallery"
       ]
     },
     {
@@ -827,6 +969,26 @@
       "height": 563,
       "bytes": 96175,
       "sha256": "de9accb6ea4b5241",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_e06153af5d2a2e55.jpg",
+      "width": 1000,
+      "height": 504,
+      "bytes": 129034,
+      "sha256": "e06153af5d2a2e55",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_ea36f7aab447d671.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 109508,
+      "sha256": "ea36f7aab447d671",
       "source_pages": [
         "/gallery"
       ]
@@ -865,7 +1027,7 @@
       "filename": "img_f1af803b99e763a9.png",
       "width": 500,
       "height": 500,
-      "bytes": 253126,
+      "bytes": 253718,
       "sha256": "f1af803b99e763a9",
       "source_pages": [
         "/feedback"
@@ -915,7 +1077,7 @@
       "filename": "img_fa77e222e0dc5140.png",
       "width": 88,
       "height": 88,
-      "bytes": 1524,
+      "bytes": 1549,
       "sha256": "fa77e222e0dc5140",
       "source_pages": [
         "/సవగత",
