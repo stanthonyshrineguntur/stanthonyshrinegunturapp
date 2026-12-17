@@ -2,8 +2,8 @@
   "site_url": "https://www.stanthonyshrineguntur.com",
   "app_name": "St. Anthony Shrine, Guntur",
   "bundle_id": "com.stanthonyshrine.guntur",
-  "content_hash": "20f3bebb79f49f33",
-  "last_sync_at": "2026-12-14T10:09:23.561197+00:00",
+  "content_hash": "48eceaad4924e8c6",
+  "last_sync_at": "2026-12-17T14:46:48.620409+00:00",
   "logo_path": "data/assets/shrine-logo.png",
   "logo": {
     "filename": "shrine-logo.png",
@@ -15,7 +15,7 @@
     "te": 16,
     "en": 16
   },
-  "asset_count": 108,
+  "asset_count": 97,
   "assets": [
     {
       "filename": "img_034f73e18210db51.jpg",
@@ -28,16 +28,6 @@
       ]
     },
     {
-      "filename": "img_03526601c7f26e2b.jpg",
-      "width": 1000,
-      "height": 633,
-      "bytes": 144268,
-      "sha256": "03526601c7f26e2b",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_04e11990d056d78a.jpg",
       "width": 1000,
       "height": 562,
@@ -45,7 +35,6 @@
       "sha256": "04e11990d056d78a",
       "source_pages": [
         "/మతరణల-సదశ",
-        "/gallery",
         "/home/most-rev-bishops-message"
       ]
     },
@@ -226,16 +215,6 @@
       ]
     },
     {
-      "filename": "img_35b83f19ae439673.jpg",
-      "width": 1000,
-      "height": 562,
-      "bytes": 76611,
-      "sha256": "35b83f19ae439673",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_370eae157ea30c37.jpg",
       "width": 1000,
       "height": 394,
@@ -284,16 +263,6 @@
       "source_pages": [
         "/వచరణ-గరవల-సదశ",
         "/home/shrine-rectors-message"
-      ]
-    },
-    {
-      "filename": "img_3c68ded97cddda87.jpg",
-      "width": 1000,
-      "height": 562,
-      "bytes": 89612,
-      "sha256": "3c68ded97cddda87",
-      "source_pages": [
-        "/gallery"
       ]
     },
     {
@@ -471,16 +440,6 @@
       ]
     },
     {
-      "filename": "img_720c43ac847a96a1.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 96246,
-      "sha256": "720c43ac847a96a1",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_72498179da3e89de.jpg",
       "width": 1000,
       "height": 562,
@@ -526,26 +485,6 @@
       "height": 563,
       "bytes": 86210,
       "sha256": "77a34c4c252c0831",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_7b3dd1b5bff73be3.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 138530,
-      "sha256": "7b3dd1b5bff73be3",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_7c0819dff78cda97.jpg",
-      "width": 1000,
-      "height": 633,
-      "bytes": 147227,
-      "sha256": "7c0819dff78cda97",
       "source_pages": [
         "/gallery"
       ]
@@ -916,7 +855,6 @@
       "sha256": "d01164c02274a3c5",
       "source_pages": [
         "/పరశదధ-సలవ-మరగమ",
-        "/gallery",
         "/home/stations-of-the-cross"
       ]
     },
@@ -930,16 +868,6 @@
         "/మమ",
         "/gallery",
         "/home/about-us"
-      ]
-    },
-    {
-      "filename": "img_d2b670c0f884ee70.jpg",
-      "width": 1000,
-      "height": 562,
-      "bytes": 94114,
-      "sha256": "d2b670c0f884ee70",
-      "source_pages": [
-        "/gallery"
       ]
     },
     {
@@ -961,36 +889,6 @@
       "source_pages": [
         "/పనత-అతనవర-ఆతమగత",
         "/home/punitha-anthony-vaari-aathmageetham"
-      ]
-    },
-    {
-      "filename": "img_de9accb6ea4b5241.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 96175,
-      "sha256": "de9accb6ea4b5241",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_e06153af5d2a2e55.jpg",
-      "width": 1000,
-      "height": 504,
-      "bytes": 129034,
-      "sha256": "e06153af5d2a2e55",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_ea36f7aab447d671.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 109508,
-      "sha256": "ea36f7aab447d671",
-      "source_pages": [
-        "/gallery"
       ]
     },
     {
@@ -1125,16 +1023,6 @@
       "sha256": "fe35a01828d07291",
       "source_pages": [
         "/home"
-      ]
-    },
-    {
-      "filename": "img_ff26da154cbfc1d0.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 110552,
-      "sha256": "ff26da154cbfc1d0",
-      "source_pages": [
-        "/gallery"
       ]
     },
     {
