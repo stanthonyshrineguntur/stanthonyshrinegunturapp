@@ -2,8 +2,8 @@
   "site_url": "https://www.stanthonyshrineguntur.com",
   "app_name": "St. Anthony Shrine, Guntur",
   "bundle_id": "com.stanthonyshrine.guntur",
-  "content_hash": "ae263ac76809d23e",
-  "last_sync_at": "2026-12-27T08:41:53.025633+00:00",
+  "content_hash": "a13ecb977a8789f4",
+  "last_sync_at": "2026-12-27T10:32:37.575801+00:00",
   "logo_path": "data/assets/shrine-logo.png",
   "logo": {
     "filename": "shrine-logo.png",
@@ -15,7 +15,7 @@
     "te": 16,
     "en": 16
   },
-  "asset_count": 261,
+  "asset_count": 270,
   "assets": [
     {
       "filename": "img_0077fcaedc2328ab.jpg",
@@ -385,16 +385,6 @@
       ]
     },
     {
-      "filename": "img_1f61015124c44ebc.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 70311,
-      "sha256": "1f61015124c44ebc",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_20a124c14114e302.jpg",
       "width": 1000,
       "height": 450,
@@ -566,11 +556,31 @@
       ]
     },
     {
+      "filename": "img_2e579f2a769c1059.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 143638,
+      "sha256": "2e579f2a769c1059",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_2ed756393155e1e9.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 107079,
       "sha256": "2ed756393155e1e9",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_2f54f93931adf354.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 80475,
+      "sha256": "2f54f93931adf354",
       "source_pages": [
         "/gallery"
       ]
@@ -1111,6 +1121,16 @@
       ]
     },
     {
+      "filename": "img_6a0d0931118d1a49.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 164474,
+      "sha256": "6a0d0931118d1a49",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_6bf669236b6f092b.jpg",
       "width": 1000,
       "height": 562,
@@ -1616,6 +1636,16 @@
       ]
     },
     {
+      "filename": "img_99ba7cd7a059f65e.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 110793,
+      "sha256": "99ba7cd7a059f65e",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_99e55cb82c7486ce.jpg",
       "width": 1000,
       "height": 563,
@@ -1631,16 +1661,6 @@
       "height": 649,
       "bytes": 125411,
       "sha256": "9cce0f21b061e5e5",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_9d6db464d4155335.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 164474,
-      "sha256": "9d6db464d4155335",
       "source_pages": [
         "/gallery"
       ]
@@ -1702,6 +1722,16 @@
       "height": 563,
       "bytes": 94953,
       "sha256": "a310a3b3538f381d",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_a34bcb1087c6db0e.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 118062,
+      "sha256": "a34bcb1087c6db0e",
       "source_pages": [
         "/gallery"
       ]
@@ -1849,6 +1879,16 @@
       "height": 504,
       "bytes": 113813,
       "sha256": "add6bcd19982ed18",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_af321a0d9bd33504.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 123819,
+      "sha256": "af321a0d9bd33504",
       "source_pages": [
         "/gallery"
       ]
@@ -2005,6 +2045,16 @@
       ]
     },
     {
+      "filename": "img_be9ef783ad0fdf66.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 124123,
+      "sha256": "be9ef783ad0fdf66",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_bed4a9f1ee6c3b76.jpg",
       "width": 1000,
       "height": 649,
@@ -2081,6 +2131,16 @@
       "height": 563,
       "bytes": 95253,
       "sha256": "c69761fcff33626c",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_c8788f750991ab2f.jpg",
+      "width": 450,
+      "height": 1000,
+      "bytes": 87608,
+      "sha256": "c8788f750991ab2f",
       "source_pages": [
         "/gallery"
       ]
@@ -2166,6 +2226,7 @@
       "sha256": "d01164c02274a3c5",
       "source_pages": [
         "/పరశదధ-సలవ-మరగమ",
+        "/gallery",
         "/home/stations-of-the-cross"
       ]
     },
@@ -2202,11 +2263,31 @@
       ]
     },
     {
+      "filename": "img_d225c33cc1fbd064.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 134519,
+      "sha256": "d225c33cc1fbd064",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_d2b670c0f884ee70.jpg",
       "width": 1000,
       "height": 562,
       "bytes": 94114,
       "sha256": "d2b670c0f884ee70",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_d2fe89c4b3aecf21.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 131617,
+      "sha256": "d2fe89c4b3aecf21",
       "source_pages": [
         "/gallery"
       ]
@@ -2393,16 +2474,6 @@
       ]
     },
     {
-      "filename": "img_e784b773b6fac3c9.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 61632,
-      "sha256": "e784b773b6fac3c9",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_e91145bd5036291e.jpg",
       "width": 1000,
       "height": 649,
@@ -2418,6 +2489,16 @@
       "height": 649,
       "bytes": 132794,
       "sha256": "e9d987cd01beaa8d",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_ea36f7aab447d671.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 109508,
+      "sha256": "ea36f7aab447d671",
       "source_pages": [
         "/gallery"
       ]
@@ -2468,16 +2549,6 @@
       "height": 649,
       "bytes": 104961,
       "sha256": "ee3cfcab0eff0708",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_f19b7260930e8914.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 70643,
-      "sha256": "f19b7260930e8914",
       "source_pages": [
         "/gallery"
       ]
@@ -2637,6 +2708,16 @@
       ]
     },
     {
+      "filename": "img_fce36cb22a34259c.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 99889,
+      "sha256": "fce36cb22a34259c",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_fe351145c97a85a2.jpg",
       "width": 1000,
       "height": 667,
@@ -2672,6 +2753,16 @@
       "height": 563,
       "bytes": 110552,
       "sha256": "ff26da154cbfc1d0",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_fff2f13772594e03.jpg",
+      "width": 1000,
+      "height": 633,
+      "bytes": 146773,
+      "sha256": "fff2f13772594e03",
       "source_pages": [
         "/gallery"
       ]
