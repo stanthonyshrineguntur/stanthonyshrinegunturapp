@@ -2,8 +2,8 @@
   "site_url": "https://www.stanthonyshrineguntur.com",
   "app_name": "St. Anthony Shrine, Guntur",
   "bundle_id": "com.stanthonyshrine.guntur",
-  "content_hash": "20f3bebb79f49f33",
-  "last_sync_at": "2026-12-21T04:57:00.611310+00:00",
+  "content_hash": "7da21eb1e8d16b6c",
+  "last_sync_at": "2026-12-27T02:45:01.572586+00:00",
   "logo_path": "data/assets/shrine-logo.png",
   "logo": {
     "filename": "shrine-logo.png",
@@ -15,7 +15,7 @@
     "te": 16,
     "en": 16
   },
-  "asset_count": 108,
+  "asset_count": 120,
   "assets": [
     {
       "filename": "img_034f73e18210db51.jpg",
@@ -155,6 +155,16 @@
       ]
     },
     {
+      "filename": "img_21fdd6ec5c5c4ec7.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 137142,
+      "sha256": "21fdd6ec5c5c4ec7",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_25816663b6e182e0.jpg",
       "width": 1000,
       "height": 667,
@@ -181,6 +191,16 @@
       "height": 563,
       "bytes": 126611,
       "sha256": "2ca8b6a49e71ff6d",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_2e0a23d70be1cb41.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 135700,
+      "sha256": "2e0a23d70be1cb41",
       "source_pages": [
         "/gallery"
       ]
@@ -266,6 +286,16 @@
       ]
     },
     {
+      "filename": "img_384efe2d9f0d38d5.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 139550,
+      "sha256": "384efe2d9f0d38d5",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_39be20031b083f62.jpg",
       "width": 1000,
       "height": 887,
@@ -307,6 +337,16 @@
       ]
     },
     {
+      "filename": "img_3ddbd1e439a297b7.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 139640,
+      "sha256": "3ddbd1e439a297b7",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_493adadd076544df.jpg",
       "width": 1000,
       "height": 563,
@@ -328,6 +368,16 @@
       ]
     },
     {
+      "filename": "img_4b535e2e9ff87115.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 137804,
+      "sha256": "4b535e2e9ff87115",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_4dcc469f42e7ab19.jpg",
       "width": 910,
       "height": 605,
@@ -336,6 +386,16 @@
       "source_pages": [
         "/అనదన-పరరథనల",
         "/home/prayers"
+      ]
+    },
+    {
+      "filename": "img_50a5d9655423c16a.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 138877,
+      "sha256": "50a5d9655423c16a",
+      "source_pages": [
+        "/gallery"
       ]
     },
     {
@@ -561,6 +621,16 @@
       ]
     },
     {
+      "filename": "img_7c9ab94bb7af7b66.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 136966,
+      "sha256": "7c9ab94bb7af7b66",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_7ef35eb8efab318e.jpg",
       "width": 654,
       "height": 380,
@@ -590,6 +660,16 @@
       "source_pages": [
         "/మమ",
         "/home/about-us"
+      ]
+    },
+    {
+      "filename": "img_872a183b876e227b.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 134768,
+      "sha256": "872a183b876e227b",
+      "source_pages": [
+        "/gallery"
       ]
     },
     {
@@ -921,6 +1001,16 @@
       ]
     },
     {
+      "filename": "img_d177394de80ad7c6.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 129660,
+      "sha256": "d177394de80ad7c6",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_d1fefebcb3c61714.jpg",
       "width": 1000,
       "height": 562,
@@ -933,11 +1023,31 @@
       ]
     },
     {
+      "filename": "img_d225c33cc1fbd064.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 134519,
+      "sha256": "d225c33cc1fbd064",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_d2b670c0f884ee70.jpg",
       "width": 1000,
       "height": 562,
       "bytes": 94114,
       "sha256": "d2b670c0f884ee70",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_d2fe89c4b3aecf21.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 131617,
+      "sha256": "d2fe89c4b3aecf21",
       "source_pages": [
         "/gallery"
       ]
@@ -1041,6 +1151,16 @@
       "sha256": "f41a717d10f16106",
       "source_pages": [
         "/పజ-కరయకరమమల"
+      ]
+    },
+    {
+      "filename": "img_f440c5b2077d44dd.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 148655,
+      "sha256": "f440c5b2077d44dd",
+      "source_pages": [
+        "/gallery"
       ]
     },
     {

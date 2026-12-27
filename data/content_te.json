@@ -6566,6 +6566,122 @@
           "align": "center"
         },
         {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_50a5d9655423c16a.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_2e0a23d70be1cb41.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
+        },
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_3ddbd1e439a297b7.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_f440c5b2077d44dd.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
+        },
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_384efe2d9f0d38d5.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_7c9ab94bb7af7b66.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
+        },
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_d225c33cc1fbd064.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_21fdd6ec5c5c4ec7.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
+        },
+        {
           "type": "heading",
           "level": 2,
           "text": "పునీత అంతోనివారి పుణ్యక్షేత్రం, నగరంపాలెం, గుంటూరు",
@@ -6581,204 +6697,24 @@
           "type": "carousel",
           "images": [
             {
-              "asset": "img_cbd4d93d0442e1fb.jpg",
-              "width": 1000,
-              "height": 450
-            },
-            {
-              "asset": "img_12c72733941e42a5.jpg",
-              "width": 1000,
-              "height": 450
-            },
-            {
-              "asset": "img_c8788f750991ab2f.jpg",
-              "width": 450,
-              "height": 1000
-            },
-            {
-              "asset": "img_edd1706a2a5ca76d.jpg",
-              "width": 1000,
-              "height": 450
-            },
-            {
-              "asset": "img_fa2befdee76c9d96.jpg",
-              "width": 1000,
-              "height": 450
-            },
-            {
-              "asset": "img_20a124c14114e302.jpg",
-              "width": 1000,
-              "height": 450
-            },
-            {
-              "asset": "img_732c29f8b4c2b032.jpg",
+              "asset": "img_d177394de80ad7c6.jpg",
               "width": 1000,
               "height": 563
             },
             {
-              "asset": "img_99e55cb82c7486ce.jpg",
+              "asset": "img_d2fe89c4b3aecf21.jpg",
               "width": 1000,
               "height": 563
             },
             {
-              "asset": "img_ec6a90a41bac7d74.jpg",
+              "asset": "img_872a183b876e227b.jpg",
               "width": 1000,
               "height": 563
             },
             {
-              "asset": "img_c69761fcff33626c.jpg",
+              "asset": "img_4b535e2e9ff87115.jpg",
               "width": 1000,
               "height": 563
-            },
-            {
-              "asset": "img_6e0c46ddebf54f42.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_73b54a6589273f09.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_2ca8b6a49e71ff6d.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_8b3cc14192a23819.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_a34bcb1087c6db0e.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_ff26da154cbfc1d0.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_978a42eaff0dc34c.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_58a34aeaf7dc7cbd.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_77a34c4c252c0831.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_673ddd67c74452bd.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_2c310d6e95090496.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_de9accb6ea4b5241.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_720c43ac847a96a1.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_a310a3b3538f381d.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_c500ad445b14ade0.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_10af44ec9d223b84.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_7c1bcf96986b3521.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_a8fcf72680f85c9c.jpg",
-              "width": 1000,
-              "height": 563
-            },
-            {
-              "asset": "img_add6bcd19982ed18.jpg",
-              "width": 1000,
-              "height": 504
-            },
-            {
-              "asset": "img_e06153af5d2a2e55.jpg",
-              "width": 1000,
-              "height": 504
-            },
-            {
-              "asset": "img_2e579f2a769c1059.jpg",
-              "width": 1000,
-              "height": 633
-            },
-            {
-              "asset": "img_105130ee9a217c4d.jpg",
-              "width": 1000,
-              "height": 633
-            },
-            {
-              "asset": "img_034f73e18210db51.jpg",
-              "width": 1000,
-              "height": 633
-            },
-            {
-              "asset": "img_03526601c7f26e2b.jpg",
-              "width": 1000,
-              "height": 633
-            },
-            {
-              "asset": "img_34cf263456bb2b6a.jpg",
-              "width": 1000,
-              "height": 633
-            },
-            {
-              "asset": "img_f88ec3108003773e.jpg",
-              "width": 1000,
-              "height": 633
-            },
-            {
-              "asset": "img_7c0819dff78cda97.jpg",
-              "width": 1000,
-              "height": 633
-            },
-            {
-              "asset": "img_fff2f13772594e03.jpg",
-              "width": 1000,
-              "height": 633
-            },
-            {
-              "asset": "img_61df5e5ed76a6252.jpg",
-              "width": 1000,
-              "height": 504
-            },
-            {
-              "asset": "img_379dcb1d65048ce1.jpg",
-              "width": 1000,
-              "height": 504
             }
           ]
         },
