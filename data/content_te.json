@@ -6792,7 +6792,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_e18a0e83a0e3a0c7.jpg",
+                "asset": "img_78d721c79606f235.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6937,7 +6937,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_51f7f598bab7bf25.jpg",
+                "asset": "img_4fa23d4ab3fe2c42.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7014,7 +7014,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_c412666ae40acca1.jpg",
+                "asset": "img_bbd9667dc1d261b7.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7256,7 +7256,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_e6540177b200df3a.jpg",
+                "asset": "img_2b5ddbd491ed78e6.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7449,7 +7449,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_e14d3c4bf18c8654.jpg",
+                "asset": "img_a3a39e970715097c.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7478,7 +7478,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_fc3e65116e3976bc.jpg",
+                "asset": "img_3779644d37f138cd.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7720,7 +7720,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_aff8e2289d4309d5.jpg",
+                "asset": "img_b2c993bb7642b98d.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7768,7 +7768,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_bb65c7511f5b5ca7.jpg",
+                "asset": "img_0077fcaedc2328ab.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -8232,7 +8232,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_79ccb11183270e01.jpg",
+                "asset": "img_8eb423b0d822d056.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -8609,7 +8609,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_bb0105989f68d67c.jpg",
+                "asset": "img_bf22781b37cba22c.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -8619,7 +8619,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_10872ac587fcd4db.jpg",
+                "asset": "img_85666f530579baa5.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -8735,7 +8735,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_f640f8510fec2273.jpg",
+                "asset": "img_1d3706638066b1d9.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -8783,7 +8783,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_9844b1c9c9ade1f0.jpg",
+                "asset": "img_a0e9c081e9218a16.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -8908,11 +8908,6 @@
         {
           "type": "carousel",
           "images": [
-            {
-              "asset": "img_d177394de80ad7c6.jpg",
-              "width": 1000,
-              "height": 563
-            },
             {
               "asset": "img_d2fe89c4b3aecf21.jpg",
               "width": 1000,
@@ -9137,11 +9132,6 @@
             },
             {
               "asset": "img_61df5e5ed76a6252.jpg",
-              "width": 1000,
-              "height": 504
-            },
-            {
-              "asset": "img_379dcb1d65048ce1.jpg",
               "width": 1000,
               "height": 504
             }
