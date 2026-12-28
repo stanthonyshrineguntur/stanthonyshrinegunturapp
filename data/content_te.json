@@ -6554,7 +6554,7 @@
       "slug": "/gallery",
       "lang": "te",
       "title": "చిత్రలహరి",
-      "hero_asset": null,
+      "hero_asset": "img_0fb87a2061abe752.jpg",
       "announcement": "",
       "paired_href_hint": null,
       "blocks": [
@@ -6562,7 +6562,7 @@
           "type": "hero",
           "title": "చిత్రలహరి",
           "subtitle": "",
-          "asset": null,
+          "asset": "img_0fb87a2061abe752.jpg",
           "align": "center"
         },
         {
@@ -6571,7 +6571,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_7c6e80138741ba9a.jpg",
+                "asset": "img_844c93904d6ba29a.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6658,7 +6658,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_0a67a938f973683b.jpg",
+                "asset": "img_2533550dcd7d7792.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6668,7 +6668,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_2b1f9ab26f786c44.jpg",
+                "asset": "img_d4084799ee30420f.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6697,7 +6697,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_9f348d03b72383ca.jpg",
+                "asset": "img_41cc6fd338812d36.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6741,7 +6741,7 @@
         },
         {
           "type": "image",
-          "asset": "img_be0160d4023f5c72.jpg",
+          "asset": "img_13d9230d5e2d4262.jpg",
           "alt": "",
           "width": 1000,
           "height": 552,
@@ -6763,7 +6763,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_d3ac661880d54f95.jpg",
+                "asset": "img_2e0a23d70be1cb41.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6792,7 +6792,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_78d721c79606f235.jpg",
+                "asset": "img_e18a0e83a0e3a0c7.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6821,7 +6821,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_d15bcab8fdcd9e41.jpg",
+                "asset": "img_e6456b6f743748e7.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6927,7 +6927,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_936a0b1baaf34e87.jpg",
+                "asset": "img_cd757a0ab1e729dc.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6937,7 +6937,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_4fa23d4ab3fe2c42.jpg",
+                "asset": "img_51f7f598bab7bf25.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -6956,7 +6956,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_92f5363ddbe1ac4c.jpg",
+                "asset": "img_df209240430ee373.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7014,7 +7014,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_bbd9667dc1d261b7.jpg",
+                "asset": "img_c412666ae40acca1.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7082,7 +7082,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_a42a29ae13333eb1.jpg",
+                "asset": "img_8bfeea288639aa11.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7140,7 +7140,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_50d53b2470e98c2f.jpg",
+                "asset": "img_e784b773b6fac3c9.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7256,7 +7256,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_2b5ddbd491ed78e6.jpg",
+                "asset": "img_e6540177b200df3a.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7449,7 +7449,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_a3a39e970715097c.jpg",
+                "asset": "img_e14d3c4bf18c8654.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7478,7 +7478,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_3779644d37f138cd.jpg",
+                "asset": "img_fc3e65116e3976bc.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7647,12 +7647,33 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_e91145bd5036291e.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_01978a72da48b84f.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_e91145bd5036291e.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "columns",
@@ -7699,7 +7720,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_b2c993bb7642b98d.jpg",
+                "asset": "img_aff8e2289d4309d5.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7747,7 +7768,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_0077fcaedc2328ab.jpg",
+                "asset": "img_bb65c7511f5b5ca7.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7771,12 +7792,33 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_6c872a56298c6db0.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_6c872a56298c6db0.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_789b43539b2ab3d7.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "columns",
@@ -7871,7 +7913,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_9004d714e0b10846.jpg",
+                "asset": "img_9cce0f21b061e5e5.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7881,7 +7923,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_d53d5cba0384b405.jpg",
+                "asset": "img_afb4f685a9c14d7f.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7900,7 +7942,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_ef83b423236c6e6c.jpg",
+                "asset": "img_243a4e36b9f7efe1.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -7953,20 +7995,62 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_c1160b10cdb9ea25.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_c1160b10cdb9ea25.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_963fab499a065610.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
-          "type": "image",
-          "asset": "img_4182077ecac48db2.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_847a9f12671a096e.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_5be18d276523ab6a.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "columns",
@@ -8003,7 +8087,7 @@
             [
               {
                 "type": "image",
-                "asset": "img_e2af9c1ef9c81405.jpg",
+                "asset": "img_b293bf1c8c868b83.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -8114,12 +8198,33 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_f3ff3c15c47e4bd9.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_f3ff3c15c47e4bd9.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_b39f8a84c39c26ac.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "columns",
@@ -8180,12 +8285,33 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_be8d9b7f643b55df.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_90c6b34e1b76253e.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_be8d9b7f643b55df.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "columns",
@@ -8217,36 +8343,149 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_d479191edde28ef5.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_d573f7af8fbbce39.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_d479191edde28ef5.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
-          "type": "image",
-          "asset": "img_2f63b3e737a9a6ae.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_2f63b3e737a9a6ae.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_475e432e74baa573.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
-          "type": "image",
-          "asset": "img_7e3f88cce2de7586.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_11861ea7e4f34eac.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_7e3f88cce2de7586.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
-          "type": "image",
-          "asset": "img_af321a0d9bd33504.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_af321a0d9bd33504.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_5b520ac2860a34a5.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
+        },
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_ff2365797f9bbed3.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_f8cd9df954b1a9b2.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "columns",
@@ -8307,12 +8546,33 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_22bb8ec431b9932b.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_c27dd38a5cbdb349.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_22bb8ec431b9932b.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "columns",
@@ -8373,36 +8633,33 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_474a4c71f06b8b74.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
-        },
-        {
-          "type": "image",
-          "asset": "img_700cf947918e4509.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
-        },
-        {
-          "type": "image",
-          "asset": "img_a0aff154e91c0ba0.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
-        },
-        {
-          "type": "image",
-          "asset": "img_d1f51e9e4fb3a78e.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_474a4c71f06b8b74.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_3321167053159f20.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "columns",
@@ -8410,7 +8667,94 @@
             [
               {
                 "type": "image",
-                "asset": "img_be9ef783ad0fdf66.jpg",
+                "asset": "img_1ad4fb1674992339.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_700cf947918e4509.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
+        },
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_440c6247c484f2a5.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_bcb6a5bdb77416d5.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
+        },
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_d1f51e9e4fb3a78e.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_f640f8510fec2273.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
+        },
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_ed16d69c63360ee1.jpg",
                 "alt": "",
                 "width": 1000,
                 "height": 649,
@@ -8463,28 +8807,91 @@
           ]
         },
         {
-          "type": "image",
-          "asset": "img_f440c5b2077d44dd.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_e58adcb1098ea661.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_d41de9ad9ce19e3f.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
-          "type": "image",
-          "asset": "img_7c9ab94bb7af7b66.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_384efe2d9f0d38d5.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_7c9ab94bb7af7b66.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
-          "type": "image",
-          "asset": "img_21fdd6ec5c5c4ec7.jpg",
-          "alt": "",
-          "width": 1000,
-          "height": 649,
-          "link_url": null
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "image",
+                "asset": "img_d225c33cc1fbd064.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ],
+            [
+              {
+                "type": "image",
+                "asset": "img_21fdd6ec5c5c4ec7.jpg",
+                "alt": "",
+                "width": 1000,
+                "height": 649,
+                "link_url": null
+              }
+            ]
+          ],
+          "weights": [
+            547,
+            547
+          ]
         },
         {
           "type": "heading",
@@ -8503,6 +8910,16 @@
           "images": [
             {
               "asset": "img_d177394de80ad7c6.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_d2fe89c4b3aecf21.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_872a183b876e227b.jpg",
               "width": 1000,
               "height": 563
             },
@@ -8529,6 +8946,21 @@
           "type": "carousel",
           "images": [
             {
+              "asset": "img_cbd4d93d0442e1fb.jpg",
+              "width": 1000,
+              "height": 450
+            },
+            {
+              "asset": "img_12c72733941e42a5.jpg",
+              "width": 1000,
+              "height": 450
+            },
+            {
+              "asset": "img_c8788f750991ab2f.jpg",
+              "width": 450,
+              "height": 1000
+            },
+            {
               "asset": "img_edd1706a2a5ca76d.jpg",
               "width": 1000,
               "height": 450
@@ -8544,12 +8976,22 @@
               "height": 450
             },
             {
+              "asset": "img_732c29f8b4c2b032.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
               "asset": "img_99e55cb82c7486ce.jpg",
               "width": 1000,
               "height": 563
             },
             {
               "asset": "img_ec6a90a41bac7d74.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_c69761fcff33626c.jpg",
               "width": 1000,
               "height": 563
             },
@@ -8564,7 +9006,17 @@
               "height": 563
             },
             {
+              "asset": "img_2ca8b6a49e71ff6d.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
               "asset": "img_8b3cc14192a23819.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_a34bcb1087c6db0e.jpg",
               "width": 1000,
               "height": 563
             },
@@ -8584,7 +9036,17 @@
               "height": 563
             },
             {
+              "asset": "img_77a34c4c252c0831.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
               "asset": "img_673ddd67c74452bd.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_2c310d6e95090496.jpg",
               "width": 1000,
               "height": 563
             },
@@ -8595,6 +9057,11 @@
             },
             {
               "asset": "img_720c43ac847a96a1.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_a310a3b3538f381d.jpg",
               "width": 1000,
               "height": 563
             },
@@ -8614,6 +9081,11 @@
               "height": 563
             },
             {
+              "asset": "img_a8fcf72680f85c9c.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
               "asset": "img_add6bcd19982ed18.jpg",
               "width": 1000,
               "height": 504
@@ -8624,7 +9096,17 @@
               "height": 504
             },
             {
+              "asset": "img_2e579f2a769c1059.jpg",
+              "width": 1000,
+              "height": 633
+            },
+            {
               "asset": "img_105130ee9a217c4d.jpg",
+              "width": 1000,
+              "height": 633
+            },
+            {
+              "asset": "img_034f73e18210db51.jpg",
               "width": 1000,
               "height": 633
             },
@@ -8634,9 +9116,34 @@
               "height": 633
             },
             {
+              "asset": "img_34cf263456bb2b6a.jpg",
+              "width": 1000,
+              "height": 633
+            },
+            {
+              "asset": "img_f88ec3108003773e.jpg",
+              "width": 1000,
+              "height": 633
+            },
+            {
               "asset": "img_7c0819dff78cda97.jpg",
               "width": 1000,
               "height": 633
+            },
+            {
+              "asset": "img_fff2f13772594e03.jpg",
+              "width": 1000,
+              "height": 633
+            },
+            {
+              "asset": "img_61df5e5ed76a6252.jpg",
+              "width": 1000,
+              "height": 504
+            },
+            {
+              "asset": "img_379dcb1d65048ce1.jpg",
+              "width": 1000,
+              "height": 504
             }
           ]
         },
@@ -8661,6 +9168,21 @@
               "height": 562
             },
             {
+              "asset": "img_ac20d7d326459bfd.jpg",
+              "width": 1000,
+              "height": 562
+            },
+            {
+              "asset": "img_7665d3d1aa14c44f.jpg",
+              "width": 1000,
+              "height": 562
+            },
+            {
+              "asset": "img_8fab2ce6160ff043.jpg",
+              "width": 1000,
+              "height": 562
+            },
+            {
               "asset": "img_95fd64af2cb06820.jpg",
               "width": 1000,
               "height": 562
@@ -8672,6 +9194,11 @@
             },
             {
               "asset": "img_6fd25e0bc262313e.jpg",
+              "width": 1000,
+              "height": 562
+            },
+            {
+              "asset": "img_fce36cb22a34259c.jpg",
               "width": 1000,
               "height": 562
             },
@@ -8702,6 +9229,21 @@
             },
             {
               "asset": "img_d2b670c0f884ee70.jpg",
+              "width": 1000,
+              "height": 562
+            },
+            {
+              "asset": "img_2f54f93931adf354.jpg",
+              "width": 1000,
+              "height": 562
+            },
+            {
+              "asset": "img_eab9ae516287f803.jpg",
+              "width": 1000,
+              "height": 562
+            },
+            {
+              "asset": "img_81f70c48d2d41af2.jpg",
               "width": 1000,
               "height": 562
             },
@@ -8743,7 +9285,22 @@
           "type": "carousel",
           "images": [
             {
+              "asset": "img_3c837f630d94349d.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
               "asset": "img_bc4b3ef8919107e5.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_99ba7cd7a059f65e.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_383d961655a0845d.jpg",
               "width": 1000,
               "height": 563
             },
@@ -8753,7 +9310,22 @@
               "height": 563
             },
             {
+              "asset": "img_ea36f7aab447d671.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
               "asset": "img_493adadd076544df.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_7b3dd1b5bff73be3.jpg",
+              "width": 1000,
+              "height": 563
+            },
+            {
+              "asset": "img_d01164c02274a3c5.jpg",
               "width": 1000,
               "height": 563
             },
