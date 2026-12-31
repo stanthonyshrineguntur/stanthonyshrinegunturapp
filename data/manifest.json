@@ -2,8 +2,8 @@
   "site_url": "https://www.stanthonyshrineguntur.com",
   "app_name": "St. Anthony Shrine, Guntur",
   "bundle_id": "com.stanthonyshrine.guntur",
-  "content_hash": "dacaaff849e626da",
-  "last_sync_at": "2026-12-31T12:48:58.320849+00:00",
+  "content_hash": "7505c12c34e317aa",
+  "last_sync_at": "2026-12-31T14:49:44.285098+00:00",
   "logo_path": "data/assets/shrine-logo.png",
   "logo": {
     "filename": "shrine-logo.png",
@@ -912,16 +912,6 @@
       "height": 649,
       "bytes": 98730,
       "sha256": "4182077ecac48db2",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_41cc6fd338812d36.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 168914,
-      "sha256": "41cc6fd338812d36",
       "source_pages": [
         "/gallery"
       ]
@@ -1871,6 +1861,16 @@
       "height": 649,
       "bytes": 122334,
       "sha256": "9f1f2747b840eb39",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_9f348d03b72383ca.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 168930,
+      "sha256": "9f348d03b72383ca",
       "source_pages": [
         "/gallery"
       ]
