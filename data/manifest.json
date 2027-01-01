@@ -2,8 +2,8 @@
   "site_url": "https://www.stanthonyshrineguntur.com",
   "app_name": "St. Anthony Shrine, Guntur",
   "bundle_id": "com.stanthonyshrine.guntur",
-  "content_hash": "e0e66787a675b916",
-  "last_sync_at": "2027-01-01T04:57:08.323201+00:00",
+  "content_hash": "d2fbb94c9c9807f3",
+  "last_sync_at": "2027-01-01T07:02:44.631917+00:00",
   "logo_path": "data/assets/shrine-logo.png",
   "logo": {
     "filename": "shrine-logo.png",
@@ -15,44 +15,14 @@
     "te": 16,
     "en": 16
   },
-  "asset_count": 282,
+  "asset_count": 218,
   "assets": [
-    {
-      "filename": "img_0077fcaedc2328ab.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 68621,
-      "sha256": "0077fcaedc2328ab",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
     {
       "filename": "img_01978a72da48b84f.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 52469,
       "sha256": "01978a72da48b84f",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_034f73e18210db51.jpg",
-      "width": 1000,
-      "height": 633,
-      "bytes": 142198,
-      "sha256": "034f73e18210db51",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_03526601c7f26e2b.jpg",
-      "width": 1000,
-      "height": 633,
-      "bytes": 144268,
-      "sha256": "03526601c7f26e2b",
       "source_pages": [
         "/gallery"
       ]
@@ -65,18 +35,7 @@
       "sha256": "04e11990d056d78a",
       "source_pages": [
         "/మతరణల-సదశ",
-        "/gallery",
         "/home/most-rev-bishops-message"
-      ]
-    },
-    {
-      "filename": "img_0549c2a1cb5eadfe.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 114393,
-      "sha256": "0549c2a1cb5eadfe",
-      "source_pages": [
-        "/gallery"
       ]
     },
     {
@@ -93,16 +52,6 @@
       ]
     },
     {
-      "filename": "img_079691492d92e265.jpg",
-      "width": 562,
-      "height": 1000,
-      "bytes": 82296,
-      "sha256": "079691492d92e265",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_07f08c0cb85468c8.jpg",
       "width": 1000,
       "height": 649,
@@ -113,21 +62,21 @@
       ]
     },
     {
-      "filename": "img_084ebc96b4398795.jpg",
+      "filename": "img_07f4fa7901a54a62.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 85987,
-      "sha256": "084ebc96b4398795",
+      "bytes": 170949,
+      "sha256": "07f4fa7901a54a62",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_094fb5718fc4a61c.jpg",
+      "filename": "img_084ebc96b4398795.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 70973,
-      "sha256": "094fb5718fc4a61c",
+      "bytes": 85987,
+      "sha256": "084ebc96b4398795",
       "source_pages": [
         "/gallery"
       ]
@@ -148,6 +97,16 @@
       "height": 552,
       "bytes": 115871,
       "sha256": "09cbe2f22b090061",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_0b011d6da1b927e5.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 126821,
+      "sha256": "0b011d6da1b927e5",
       "source_pages": [
         "/gallery"
       ]
@@ -195,41 +154,11 @@
       ]
     },
     {
-      "filename": "img_0fb87a2061abe752.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 42825,
-      "sha256": "0fb87a2061abe752",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_1011f30e985efc52.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 119624,
       "sha256": "1011f30e985efc52",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_105130ee9a217c4d.jpg",
-      "width": 1000,
-      "height": 633,
-      "bytes": 149360,
-      "sha256": "105130ee9a217c4d",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_10872ac587fcd4db.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 75105,
-      "sha256": "10872ac587fcd4db",
       "source_pages": [
         "/gallery"
       ]
@@ -245,31 +174,11 @@
       ]
     },
     {
-      "filename": "img_11431970838a47d7.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 102663,
-      "sha256": "11431970838a47d7",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_115b868a11e168fd.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 89711,
       "sha256": "115b868a11e168fd",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_11861ea7e4f34eac.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 104197,
-      "sha256": "11861ea7e4f34eac",
       "source_pages": [
         "/gallery"
       ]
@@ -285,31 +194,21 @@
       ]
     },
     {
-      "filename": "img_12c72733941e42a5.jpg",
+      "filename": "img_12d5c9811c2adf01.jpg",
       "width": 1000,
-      "height": 450,
-      "bytes": 123521,
-      "sha256": "12c72733941e42a5",
+      "height": 649,
+      "bytes": 105561,
+      "sha256": "12d5c9811c2adf01",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_137963440b537e37.jpg",
+      "filename": "img_1699a4d36ee325c6.jpg",
       "width": 1000,
-      "height": 649,
-      "bytes": 75746,
-      "sha256": "137963440b537e37",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_15a64c99b4492894.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 88702,
-      "sha256": "15a64c99b4492894",
+      "height": 562,
+      "bytes": 73220,
+      "sha256": "1699a4d36ee325c6",
       "source_pages": [
         "/gallery"
       ]
@@ -325,16 +224,6 @@
       ]
     },
     {
-      "filename": "img_177d47830b93a097.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 65062,
-      "sha256": "177d47830b93a097",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_18377af94ec73ee5.jpg",
       "width": 1000,
       "height": 649,
@@ -345,11 +234,11 @@
       ]
     },
     {
-      "filename": "img_1ad4fb1674992339.jpg",
+      "filename": "img_1b2fe4681a776513.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 116905,
-      "sha256": "1ad4fb1674992339",
+      "bytes": 72256,
+      "sha256": "1b2fe4681a776513",
       "source_pages": [
         "/gallery"
       ]
@@ -385,16 +274,6 @@
       ]
     },
     {
-      "filename": "img_1d3706638066b1d9.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 120604,
-      "sha256": "1d3706638066b1d9",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_1db6d5d43c10ec62.jpg",
       "width": 1000,
       "height": 649,
@@ -410,16 +289,6 @@
       "height": 649,
       "bytes": 129354,
       "sha256": "1ea635ff781299bf",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_1edca6ba3f2ca68f.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 119543,
-      "sha256": "1edca6ba3f2ca68f",
       "source_pages": [
         "/gallery"
       ]
@@ -445,31 +314,11 @@
       ]
     },
     {
-      "filename": "img_203c1faba189f7fe.jpg",
+      "filename": "img_21882972b515f505.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 124174,
-      "sha256": "203c1faba189f7fe",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_2132867e0b4c6dd3.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 70641,
-      "sha256": "2132867e0b4c6dd3",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_21fdd6ec5c5c4ec7.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 137142,
-      "sha256": "21fdd6ec5c5c4ec7",
+      "bytes": 94372,
+      "sha256": "21882972b515f505",
       "source_pages": [
         "/gallery"
       ]
@@ -480,36 +329,6 @@
       "height": 649,
       "bytes": 163949,
       "sha256": "240e63688315240f",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_243a4e36b9f7efe1.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 127463,
-      "sha256": "243a4e36b9f7efe1",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_24a723ca3b29a157.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 120861,
-      "sha256": "24a723ca3b29a157",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_24bdd0f6e49afcfa.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 102514,
-      "sha256": "24bdd0f6e49afcfa",
       "source_pages": [
         "/gallery"
       ]
@@ -536,16 +355,6 @@
       ]
     },
     {
-      "filename": "img_27c1eb0891d5def0.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 101189,
-      "sha256": "27c1eb0891d5def0",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_2886d34ab2761ead.jpg",
       "width": 1000,
       "height": 649,
@@ -566,11 +375,21 @@
       ]
     },
     {
-      "filename": "img_2c310d6e95090496.jpg",
+      "filename": "img_2b5ddbd491ed78e6.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 66783,
+      "sha256": "2b5ddbd491ed78e6",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_2ca8b6a49e71ff6d.jpg",
       "width": 1000,
       "height": 563,
-      "bytes": 86197,
-      "sha256": "2c310d6e95090496",
+      "bytes": 126611,
+      "sha256": "2ca8b6a49e71ff6d",
       "source_pages": [
         "/gallery"
       ]
@@ -606,11 +425,21 @@
       ]
     },
     {
-      "filename": "img_2ed756393155e1e9.jpg",
+      "filename": "img_2e579f2a769c1059.jpg",
       "width": 1000,
-      "height": 649,
-      "bytes": 107079,
-      "sha256": "2ed756393155e1e9",
+      "height": 633,
+      "bytes": 143638,
+      "sha256": "2e579f2a769c1059",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_2f54f93931adf354.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 80475,
+      "sha256": "2f54f93931adf354",
       "source_pages": [
         "/gallery"
       ]
@@ -646,51 +475,31 @@
       ]
     },
     {
-      "filename": "img_3240896cbb405987.jpg",
+      "filename": "img_32b7cc57c868cf67.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 66659,
-      "sha256": "3240896cbb405987",
+      "bytes": 107021,
+      "sha256": "32b7cc57c868cf67",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_330caa666dce020c.jpg",
+      "filename": "img_350a75e1fbf151da.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 106713,
-      "sha256": "330caa666dce020c",
+      "bytes": 61552,
+      "sha256": "350a75e1fbf151da",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_332c676927a84924.jpg",
+      "filename": "img_35db6ee3c30ed7af.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 168488,
-      "sha256": "332c676927a84924",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_34cf263456bb2b6a.jpg",
-      "width": 1000,
-      "height": 633,
-      "bytes": 149245,
-      "sha256": "34cf263456bb2b6a",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_35b83f19ae439673.jpg",
-      "width": 1000,
-      "height": 562,
-      "bytes": 76611,
-      "sha256": "35b83f19ae439673",
+      "bytes": 126281,
+      "sha256": "35db6ee3c30ed7af",
       "source_pages": [
         "/gallery"
       ]
@@ -721,16 +530,6 @@
       "height": 649,
       "bytes": 123991,
       "sha256": "375f1388fdc3dbf1",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_3779644d37f138cd.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 85356,
-      "sha256": "3779644d37f138cd",
       "source_pages": [
         "/gallery"
       ]
@@ -797,16 +596,6 @@
       ]
     },
     {
-      "filename": "img_3c68ded97cddda87.jpg",
-      "width": 1000,
-      "height": 562,
-      "bytes": 89612,
-      "sha256": "3c68ded97cddda87",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_3c837f630d94349d.jpg",
       "width": 1000,
       "height": 563,
@@ -837,31 +626,11 @@
       ]
     },
     {
-      "filename": "img_3eb56ccbf8f654d9.jpg",
+      "filename": "img_440c6247c484f2a5.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 120260,
-      "sha256": "3eb56ccbf8f654d9",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_4182077ecac48db2.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 98730,
-      "sha256": "4182077ecac48db2",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_41d5066379f09147.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 138350,
-      "sha256": "41d5066379f09147",
+      "bytes": 81386,
+      "sha256": "440c6247c484f2a5",
       "source_pages": [
         "/gallery"
       ]
@@ -897,6 +666,16 @@
       ]
     },
     {
+      "filename": "img_475e432e74baa573.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 119725,
+      "sha256": "475e432e74baa573",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_49bce6f6148bb586.jpg",
       "width": 1000,
       "height": 636,
@@ -918,16 +697,6 @@
       ]
     },
     {
-      "filename": "img_4d632a488e255891.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 91826,
-      "sha256": "4d632a488e255891",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_4dcc469f42e7ab19.jpg",
       "width": 910,
       "height": 605,
@@ -936,6 +705,16 @@
       "source_pages": [
         "/అనదన-పరరథనల",
         "/home/prayers"
+      ]
+    },
+    {
+      "filename": "img_4fa23d4ab3fe2c42.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 103017,
+      "sha256": "4fa23d4ab3fe2c42",
+      "source_pages": [
+        "/gallery"
       ]
     },
     {
@@ -989,11 +768,11 @@
       ]
     },
     {
-      "filename": "img_563fb747f27fc17d.jpg",
+      "filename": "img_56910cd2f26e0f96.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 114175,
-      "sha256": "563fb747f27fc17d",
+      "bytes": 109415,
+      "sha256": "56910cd2f26e0f96",
       "source_pages": [
         "/gallery"
       ]
@@ -1049,51 +828,11 @@
       ]
     },
     {
-      "filename": "img_5c49b37a44e5a200.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 127074,
-      "sha256": "5c49b37a44e5a200",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_5f7a7e10acff65bc.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 119932,
       "sha256": "5f7a7e10acff65bc",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_5fd49ce7eb06fe08.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 120094,
-      "sha256": "5fd49ce7eb06fe08",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_5fe8359b78b27762.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 70853,
-      "sha256": "5fe8359b78b27762",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_60476f5f9fd33d0b.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 131054,
-      "sha256": "60476f5f9fd33d0b",
       "source_pages": [
         "/gallery"
       ]
@@ -1114,16 +853,6 @@
       "height": 649,
       "bytes": 105613,
       "sha256": "60fe08f3fb951a89",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_61df5e5ed76a6252.jpg",
-      "width": 1000,
-      "height": 504,
-      "bytes": 122801,
-      "sha256": "61df5e5ed76a6252",
       "source_pages": [
         "/gallery"
       ]
@@ -1151,31 +880,11 @@
       ]
     },
     {
-      "filename": "img_63c5099d45d1f5fb.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 118669,
-      "sha256": "63c5099d45d1f5fb",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_66657c702769e033.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 109045,
       "sha256": "66657c702769e033",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_66fd4d2c3acb4446.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 150533,
-      "sha256": "66fd4d2c3acb4446",
       "source_pages": [
         "/gallery"
       ]
@@ -1191,41 +900,11 @@
       ]
     },
     {
-      "filename": "img_673ddd67c74452bd.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 86507,
-      "sha256": "673ddd67c74452bd",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_692d49cc35eaf8db.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 87832,
       "sha256": "692d49cc35eaf8db",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_696104b33965a73b.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 92067,
-      "sha256": "696104b33965a73b",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_6a0d0931118d1a49.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 164474,
-      "sha256": "6a0d0931118d1a49",
       "source_pages": [
         "/gallery"
       ]
@@ -1251,51 +930,21 @@
       ]
     },
     {
-      "filename": "img_6fd25e0bc262313e.jpg",
+      "filename": "img_72498179da3e89de.jpg",
       "width": 1000,
       "height": 562,
-      "bytes": 96481,
-      "sha256": "6fd25e0bc262313e",
+      "bytes": 89071,
+      "sha256": "72498179da3e89de",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_720c43ac847a96a1.jpg",
+      "filename": "img_732c29f8b4c2b032.jpg",
       "width": 1000,
       "height": 563,
-      "bytes": 96246,
-      "sha256": "720c43ac847a96a1",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_738793cd18b7cee0.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 107021,
-      "sha256": "738793cd18b7cee0",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_756e3882c0af5c25.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 132513,
-      "sha256": "756e3882c0af5c25",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_757f16e927f2244b.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 70512,
-      "sha256": "757f16e927f2244b",
+      "bytes": 94789,
+      "sha256": "732c29f8b4c2b032",
       "source_pages": [
         "/gallery"
       ]
@@ -1311,21 +960,11 @@
       ]
     },
     {
-      "filename": "img_7665d3d1aa14c44f.jpg",
+      "filename": "img_76f397b78e65d10f.jpg",
       "width": 1000,
-      "height": 562,
-      "bytes": 101997,
-      "sha256": "7665d3d1aa14c44f",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_77a34c4c252c0831.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 86210,
-      "sha256": "77a34c4c252c0831",
+      "height": 649,
+      "bytes": 101616,
+      "sha256": "76f397b78e65d10f",
       "source_pages": [
         "/gallery"
       ]
@@ -1341,6 +980,16 @@
       ]
     },
     {
+      "filename": "img_79ccb11183270e01.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 106549,
+      "sha256": "79ccb11183270e01",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_79fca3f9e1f4dca7.jpg",
       "width": 1000,
       "height": 649,
@@ -1351,21 +1000,31 @@
       ]
     },
     {
-      "filename": "img_7b3dd1b5bff73be3.jpg",
+      "filename": "img_7bab53d307681c3e.jpg",
       "width": 1000,
-      "height": 563,
-      "bytes": 138530,
-      "sha256": "7b3dd1b5bff73be3",
+      "height": 649,
+      "bytes": 85829,
+      "sha256": "7bab53d307681c3e",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_7c0819dff78cda97.jpg",
+      "filename": "img_7c12168104092a70.jpg",
       "width": 1000,
-      "height": 633,
-      "bytes": 147227,
-      "sha256": "7c0819dff78cda97",
+      "height": 649,
+      "bytes": 123730,
+      "sha256": "7c12168104092a70",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_7c9ab94bb7af7b66.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 136966,
+      "sha256": "7c9ab94bb7af7b66",
       "source_pages": [
         "/gallery"
       ]
@@ -1412,21 +1071,21 @@
       ]
     },
     {
-      "filename": "img_809ec8198e30067d.jpg",
+      "filename": "img_7f69e00136815d69.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 116771,
-      "sha256": "809ec8198e30067d",
+      "bytes": 94078,
+      "sha256": "7f69e00136815d69",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_81f70c48d2d41af2.jpg",
+      "filename": "img_809ec8198e30067d.jpg",
       "width": 1000,
-      "height": 562,
-      "bytes": 88031,
-      "sha256": "81f70c48d2d41af2",
+      "height": 649,
+      "bytes": 116771,
+      "sha256": "809ec8198e30067d",
       "source_pages": [
         "/gallery"
       ]
@@ -1452,11 +1111,11 @@
       ]
     },
     {
-      "filename": "img_843a7e35f5d2b391.jpg",
+      "filename": "img_839d72ea014e5114.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 75462,
-      "sha256": "843a7e35f5d2b391",
+      "bytes": 135546,
+      "sha256": "839d72ea014e5114",
       "source_pages": [
         "/gallery"
       ]
@@ -1483,6 +1142,16 @@
       ]
     },
     {
+      "filename": "img_872a183b876e227b.jpg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 134768,
+      "sha256": "872a183b876e227b",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_87bf3e753e2f21b4.jpg",
       "width": 1000,
       "height": 852,
@@ -1504,11 +1173,11 @@
       ]
     },
     {
-      "filename": "img_88c032800674ac6d.jpg",
+      "filename": "img_88855be7f2445de9.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 66726,
-      "sha256": "88c032800674ac6d",
+      "bytes": 100919,
+      "sha256": "88855be7f2445de9",
       "source_pages": [
         "/gallery"
       ]
@@ -1524,16 +1193,6 @@
       ]
     },
     {
-      "filename": "img_8bfeea288639aa11.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 76099,
-      "sha256": "8bfeea288639aa11",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_8ca3f24aadea3e15.jpg",
       "width": 562,
       "height": 1000,
@@ -1542,16 +1201,6 @@
       "source_pages": [
         "/మతరణల-సదశ",
         "/home/most-rev-bishops-message"
-      ]
-    },
-    {
-      "filename": "img_8cb431c538a353c7.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 90284,
-      "sha256": "8cb431c538a353c7",
-      "source_pages": [
-        "/gallery"
       ]
     },
     {
@@ -1575,26 +1224,6 @@
       ]
     },
     {
-      "filename": "img_8eb423b0d822d056.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 106549,
-      "sha256": "8eb423b0d822d056",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_8fab2ce6160ff043.jpg",
-      "width": 1000,
-      "height": 562,
-      "bytes": 77497,
-      "sha256": "8fab2ce6160ff043",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_8ffe1a3a3fb116ff.jpg",
       "width": 1000,
       "height": 649,
@@ -1605,21 +1234,21 @@
       ]
     },
     {
-      "filename": "img_90a0fee847e183cb.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 104210,
-      "sha256": "90a0fee847e183cb",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_90c6b34e1b76253e.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 127851,
       "sha256": "90c6b34e1b76253e",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_919b6920e5a8fff6.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 62337,
+      "sha256": "919b6920e5a8fff6",
       "source_pages": [
         "/gallery"
       ]
@@ -1640,6 +1269,16 @@
       "height": 649,
       "bytes": 122134,
       "sha256": "921ce9ecc70907e8",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_941d09221e79d269.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 119617,
+      "sha256": "941d09221e79d269",
       "source_pages": [
         "/gallery"
       ]
@@ -1696,16 +1335,6 @@
       ]
     },
     {
-      "filename": "img_98be19c79f5f1fe9.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 128206,
-      "sha256": "98be19c79f5f1fe9",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_997e5b5c185e4791.jpg",
       "width": 1000,
       "height": 649,
@@ -1716,21 +1345,11 @@
       ]
     },
     {
-      "filename": "img_99e55cb82c7486ce.jpg",
+      "filename": "img_99ba7cd7a059f65e.jpg",
       "width": 1000,
       "height": 563,
-      "bytes": 103303,
-      "sha256": "99e55cb82c7486ce",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_9cce0f21b061e5e5.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 125411,
-      "sha256": "9cce0f21b061e5e5",
+      "bytes": 110793,
+      "sha256": "99ba7cd7a059f65e",
       "source_pages": [
         "/gallery"
       ]
@@ -1741,16 +1360,6 @@
       "height": 649,
       "bytes": 93062,
       "sha256": "9cec1fb7aff39f42",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_9f348d03b72383ca.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 168930,
-      "sha256": "9f348d03b72383ca",
       "source_pages": [
         "/gallery"
       ]
@@ -1807,16 +1416,6 @@
       ]
     },
     {
-      "filename": "img_a310a3b3538f381d.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 94953,
-      "sha256": "a310a3b3538f381d",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_a34bcb1087c6db0e.jpg",
       "width": 1000,
       "height": 563,
@@ -1842,16 +1441,6 @@
       "height": 649,
       "bytes": 102157,
       "sha256": "a4ae473e6b8f2505",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_a4b863d9f9388fb2.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 68048,
-      "sha256": "a4b863d9f9388fb2",
       "source_pages": [
         "/gallery"
       ]
@@ -1887,31 +1476,11 @@
       ]
     },
     {
-      "filename": "img_a7d7c229256472f0.jpg",
+      "filename": "img_a69c558efc3a3b3f.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 119725,
-      "sha256": "a7d7c229256472f0",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_a8fcf72680f85c9c.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 82613,
-      "sha256": "a8fcf72680f85c9c",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_abbcbd653321f070.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 74790,
-      "sha256": "abbcbd653321f070",
+      "bytes": 67696,
+      "sha256": "a69c558efc3a3b3f",
       "source_pages": [
         "/gallery"
       ]
@@ -1922,16 +1491,6 @@
       "height": 649,
       "bytes": 98351,
       "sha256": "abc04d985df03ed3",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_ac20d7d326459bfd.jpg",
-      "width": 1000,
-      "height": 562,
-      "bytes": 111833,
-      "sha256": "ac20d7d326459bfd",
       "source_pages": [
         "/gallery"
       ]
@@ -2044,16 +1603,6 @@
       ]
     },
     {
-      "filename": "img_b2c993bb7642b98d.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 62829,
-      "sha256": "b2c993bb7642b98d",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_b30300114587cb9d.jpg",
       "width": 1000,
       "height": 649,
@@ -2084,41 +1633,11 @@
       ]
     },
     {
-      "filename": "img_b8cfda738361df5f.jpg",
+      "filename": "img_bb0105989f68d67c.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 129023,
-      "sha256": "b8cfda738361df5f",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_ba8048d2b38cbe6b.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 122152,
-      "sha256": "ba8048d2b38cbe6b",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_bb513c7e7fd99842.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 103151,
-      "sha256": "bb513c7e7fd99842",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_bbd9667dc1d261b7.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 89601,
-      "sha256": "bbd9667dc1d261b7",
+      "bytes": 101964,
+      "sha256": "bb0105989f68d67c",
       "source_pages": [
         "/gallery"
       ]
@@ -2155,21 +1674,11 @@
       ]
     },
     {
-      "filename": "img_be0160d4023f5c72.jpg",
-      "width": 1000,
-      "height": 552,
-      "bytes": 151157,
-      "sha256": "be0160d4023f5c72",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_be8d9b7f643b55df.jpg",
+      "filename": "img_bed4a9f1ee6c3b76.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 121316,
-      "sha256": "be8d9b7f643b55df",
+      "bytes": 51926,
+      "sha256": "bed4a9f1ee6c3b76",
       "source_pages": [
         "/gallery"
       ]
@@ -2186,26 +1695,6 @@
       ]
     },
     {
-      "filename": "img_c1160b10cdb9ea25.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 136674,
-      "sha256": "c1160b10cdb9ea25",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_c27dd38a5cbdb349.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 96032,
-      "sha256": "c27dd38a5cbdb349",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_c417b32c5e9f5740.jpg",
       "width": 1000,
       "height": 649,
@@ -2216,11 +1705,11 @@
       ]
     },
     {
-      "filename": "img_c69761fcff33626c.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 95253,
-      "sha256": "c69761fcff33626c",
+      "filename": "img_c8788f750991ab2f.jpg",
+      "width": 450,
+      "height": 1000,
+      "bytes": 87608,
+      "sha256": "c8788f750991ab2f",
       "source_pages": [
         "/gallery"
       ]
@@ -2266,16 +1755,6 @@
       ]
     },
     {
-      "filename": "img_cd757a0ab1e729dc.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 102877,
-      "sha256": "cd757a0ab1e729dc",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_cf71f1708f1e2609.jpg",
       "width": 1000,
       "height": 649,
@@ -2306,26 +1785,15 @@
       "sha256": "d01164c02274a3c5",
       "source_pages": [
         "/పరశదధ-సలవ-మరగమ",
-        "/gallery",
         "/home/stations-of-the-cross"
       ]
     },
     {
-      "filename": "img_d177394de80ad7c6.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 129660,
-      "sha256": "d177394de80ad7c6",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_d1f51e9e4fb3a78e.jpg",
+      "filename": "img_d15bcab8fdcd9e41.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 122746,
-      "sha256": "d1f51e9e4fb3a78e",
+      "bytes": 99893,
+      "sha256": "d15bcab8fdcd9e41",
       "source_pages": [
         "/gallery"
       ]
@@ -2362,41 +1830,41 @@
       ]
     },
     {
-      "filename": "img_d2b670c0f884ee70.jpg",
+      "filename": "img_d2fe89c4b3aecf21.jpg",
       "width": 1000,
-      "height": 562,
-      "bytes": 94114,
-      "sha256": "d2b670c0f884ee70",
+      "height": 563,
+      "bytes": 131617,
+      "sha256": "d2fe89c4b3aecf21",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_d57329ee1d4bbd84.jpg",
+      "filename": "img_d440532d998781df.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 150341,
-      "sha256": "d57329ee1d4bbd84",
+      "bytes": 105985,
+      "sha256": "d440532d998781df",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_d573f7af8fbbce39.jpg",
+      "filename": "img_d479191edde28ef5.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 110830,
-      "sha256": "d573f7af8fbbce39",
+      "bytes": 116164,
+      "sha256": "d479191edde28ef5",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_d59ac2371955e40c.jpg",
+      "filename": "img_d5e4dcf53fe79d94.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 94878,
-      "sha256": "d59ac2371955e40c",
+      "bytes": 101240,
+      "sha256": "d5e4dcf53fe79d94",
       "source_pages": [
         "/gallery"
       ]
@@ -2407,26 +1875,6 @@
       "height": 649,
       "bytes": 123652,
       "sha256": "d944cec40c9ff57c",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_da4e589e046660ab.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 77364,
-      "sha256": "da4e589e046660ab",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_da6f945310acd52a.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 96573,
-      "sha256": "da6f945310acd52a",
       "source_pages": [
         "/gallery"
       ]
@@ -2443,41 +1891,11 @@
       ]
     },
     {
-      "filename": "img_dd9b8db3d89a57c9.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 127477,
-      "sha256": "dd9b8db3d89a57c9",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_de9accb6ea4b5241.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 96175,
-      "sha256": "de9accb6ea4b5241",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_df209240430ee373.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 103971,
       "sha256": "df209240430ee373",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_e06153af5d2a2e55.jpg",
-      "width": 1000,
-      "height": 504,
-      "bytes": 129034,
-      "sha256": "e06153af5d2a2e55",
       "source_pages": [
         "/gallery"
       ]
@@ -2493,36 +1911,6 @@
       ]
     },
     {
-      "filename": "img_e18a0e83a0e3a0c7.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 90956,
-      "sha256": "e18a0e83a0e3a0c7",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_e2af9c1ef9c81405.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 105586,
-      "sha256": "e2af9c1ef9c81405",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_e30b22e6e1849d54.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 132964,
-      "sha256": "e30b22e6e1849d54",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_e37e6f29807b412a.jpg",
       "width": 1000,
       "height": 649,
@@ -2533,21 +1921,21 @@
       ]
     },
     {
-      "filename": "img_e58adcb1098ea661.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 139640,
-      "sha256": "e58adcb1098ea661",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_e6250d6a3a4930b1.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 114606,
       "sha256": "e6250d6a3a4930b1",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_e7718ec6e6d8776d.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 132513,
+      "sha256": "e7718ec6e6d8776d",
       "source_pages": [
         "/gallery"
       ]
@@ -2573,26 +1961,6 @@
       ]
     },
     {
-      "filename": "img_e9ba2d15506b8277.jpg",
-      "width": 1000,
-      "height": 316,
-      "bytes": 63975,
-      "sha256": "e9ba2d15506b8277",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_e9d987cd01beaa8d.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 132794,
-      "sha256": "e9d987cd01beaa8d",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
       "filename": "img_ea36f7aab447d671.jpg",
       "width": 1000,
       "height": 563,
@@ -2603,31 +1971,11 @@
       ]
     },
     {
-      "filename": "img_ea99a4a536288454.jpg",
+      "filename": "img_ec6a90a41bac7d74.jpg",
       "width": 1000,
-      "height": 649,
-      "bytes": 89580,
-      "sha256": "ea99a4a536288454",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_eaa9c8e84321b528.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 126281,
-      "sha256": "eaa9c8e84321b528",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_eab9ae516287f803.jpg",
-      "width": 1000,
-      "height": 562,
-      "bytes": 85524,
-      "sha256": "eab9ae516287f803",
+      "height": 563,
+      "bytes": 133358,
+      "sha256": "ec6a90a41bac7d74",
       "source_pages": [
         "/gallery"
       ]
@@ -2643,11 +1991,21 @@
       ]
     },
     {
-      "filename": "img_ee3cfcab0eff0708.jpg",
+      "filename": "img_ed16d69c63360ee1.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 104961,
-      "sha256": "ee3cfcab0eff0708",
+      "bytes": 124123,
+      "sha256": "ed16d69c63360ee1",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_edd1706a2a5ca76d.jpg",
+      "width": 1000,
+      "height": 450,
+      "bytes": 102566,
+      "sha256": "edd1706a2a5ca76d",
       "source_pages": [
         "/gallery"
       ]
@@ -2658,6 +2016,16 @@
       "height": 649,
       "bytes": 99302,
       "sha256": "eeb9ca194cc4940a",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_f19b7260930e8914.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 70643,
+      "sha256": "f19b7260930e8914",
       "source_pages": [
         "/gallery"
       ]
@@ -2683,6 +2051,26 @@
       ]
     },
     {
+      "filename": "img_f34de88558a77b53.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 104961,
+      "sha256": "f34de88558a77b53",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_f3ff3c15c47e4bd9.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 99934,
+      "sha256": "f3ff3c15c47e4bd9",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_f41a717d10f16106.jpg",
       "width": 1000,
       "height": 504,
@@ -2703,11 +2091,11 @@
       ]
     },
     {
-      "filename": "img_f762b625987c4ab6.jpg",
+      "filename": "img_f640f8510fec2273.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 123754,
-      "sha256": "f762b625987c4ab6",
+      "bytes": 120604,
+      "sha256": "f640f8510fec2273",
       "source_pages": [
         "/gallery"
       ]
@@ -2723,21 +2111,21 @@
       ]
     },
     {
-      "filename": "img_f8cd9df954b1a9b2.jpg",
+      "filename": "img_f88ec3108003773e.jpg",
       "width": 1000,
-      "height": 649,
-      "bytes": 125496,
-      "sha256": "f8cd9df954b1a9b2",
+      "height": 633,
+      "bytes": 144796,
+      "sha256": "f88ec3108003773e",
       "source_pages": [
         "/gallery"
       ]
     },
     {
-      "filename": "img_f8d7a850d2c2bb89.jpg",
+      "filename": "img_f8a204db99a6dc5e.jpg",
       "width": 1000,
       "height": 649,
-      "bytes": 69277,
-      "sha256": "f8d7a850d2c2bb89",
+      "bytes": 103625,
+      "sha256": "f8a204db99a6dc5e",
       "source_pages": [
         "/gallery"
       ]
@@ -2748,26 +2136,6 @@
       "height": 649,
       "bytes": 123963,
       "sha256": "f97d23fc10bc6459",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_f9daff3125d707e9.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 128283,
-      "sha256": "f9daff3125d707e9",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_f9dcc7196ccd7f7e.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 127087,
-      "sha256": "f9dcc7196ccd7f7e",
       "source_pages": [
         "/gallery"
       ]
@@ -2790,16 +2158,6 @@
       "sha256": "fa28bb71b1d94e7b",
       "source_pages": [
         "/సవగత"
-      ]
-    },
-    {
-      "filename": "img_fa2befdee76c9d96.jpg",
-      "width": 1000,
-      "height": 450,
-      "bytes": 117441,
-      "sha256": "fa2befdee76c9d96",
-      "source_pages": [
-        "/gallery"
       ]
     },
     {
@@ -2827,11 +2185,31 @@
       ]
     },
     {
+      "filename": "img_fb783792e2d78af7.jpg",
+      "width": 1000,
+      "height": 649,
+      "bytes": 100092,
+      "sha256": "fb783792e2d78af7",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
       "filename": "img_fcdb79870c271362.jpg",
       "width": 1000,
       "height": 649,
       "bytes": 126195,
       "sha256": "fcdb79870c271362",
+      "source_pages": [
+        "/gallery"
+      ]
+    },
+    {
+      "filename": "img_fce36cb22a34259c.jpg",
+      "width": 1000,
+      "height": 562,
+      "bytes": 99889,
+      "sha256": "fce36cb22a34259c",
       "source_pages": [
         "/gallery"
       ]
@@ -2857,31 +2235,11 @@
       ]
     },
     {
-      "filename": "img_ff2077ac5dbf6fd6.jpg",
+      "filename": "img_fff2f13772594e03.jpg",
       "width": 1000,
-      "height": 649,
-      "bytes": 65119,
-      "sha256": "ff2077ac5dbf6fd6",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_ff2365797f9bbed3.jpg",
-      "width": 1000,
-      "height": 649,
-      "bytes": 122334,
-      "sha256": "ff2365797f9bbed3",
-      "source_pages": [
-        "/gallery"
-      ]
-    },
-    {
-      "filename": "img_ff26da154cbfc1d0.jpg",
-      "width": 1000,
-      "height": 563,
-      "bytes": 110552,
-      "sha256": "ff26da154cbfc1d0",
+      "height": 633,
+      "bytes": 146773,
+      "sha256": "fff2f13772594e03",
       "source_pages": [
         "/gallery"
       ]
